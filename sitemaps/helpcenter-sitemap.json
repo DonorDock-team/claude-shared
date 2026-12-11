@@ -2,8 +2,8 @@
   "help_center": {
     "name": "DonorDock Help Center",
     "base_url": "https://helpcenter.donordock.com",
-    "scraped_at": "2026-12-04T19:26:33Z",
-    "total_articles": 358,
+    "scraped_at": "2026-12-11T15:08:29Z",
+    "total_articles": 367,
     "total_categories": 25,
     "format": "compact"
   },
@@ -32,6 +32,7 @@
       "Updating a Stripe Subscription to DonorDock Product"
     ],
     "Product Updates": [
+      "Product Updates 12.07.2026",
       "Product Updates 11.24.2026",
       "Product Updates 11.07.2026",
       "Product Updates 10.30.2026",
@@ -96,6 +97,7 @@
     ],
     "Topics > Imports": [
       "Importing Overview 💜",
+      "Import Split Gifts into DonorDock",
       "Step-By-Step Importing Guide",
       "Detecting Duplicate Contacts during Import",
       "Import Reference Tables",
@@ -107,6 +109,7 @@
     "Topics > Transactions": [
       "Gifts Overview 💜",
       "Soft Credits Overview 💜",
+      "Split Transactions Overview 💜",
       "Pledges Overview 💜",
       "Campaigns Overview 💜",
       "Appeals Overview 💜",
@@ -128,13 +131,16 @@
       "Tracking QCD (Qualified Charitable Distribution) Gifts in DonorDock",
       "Tracking and Managing Grants in DonorDock",
       "Email Notifications for Gifts",
-      "Event Tracking in DonorDock"
+      "Event Tracking in DonorDock",
+      "Create and Manage Split Pledges",
+      "Creating and Editing Split Transactions"
     ],
     "Topics > Forms": [
       "Online Giving Forms vs. Outreach Forms"
     ],
     "Topics > Reporting": [
       "Reporting Overview 💜",
+      "View and Report on Split Gifts",
       "DonorDock Dashboards Overview 💜",
       "Creating a Report",
       "Contact Reports",
@@ -150,7 +156,7 @@
       "Forecast Dashboard",
       "Recurring Giving Dashboard",
       "Reporting on DAFpay Gifts in DonorDock",
-      "End of Year Gift Reporting",
+      "End-of-Year Reporting",
       "Birthdays in Reports",
       "Campaign Reports",
       "Creating Labels with DonorDock and Microsoft Office",
@@ -194,6 +200,7 @@
       "Create a New Automation"
     ],
     "Topics > Integrations": [
+      "How Integrations and Automations Affect Split Gifts",
       "MCP Setup",
       "Meta Pixel with DonorDock",
       "Feathr Super Pixel with DonorDock",
@@ -274,6 +281,7 @@
     ],
     "Topics > Donor Communications > Receipts": [
       "Receipts Overview 💜",
+      "Split Gift Details in Receipts",
       "Setting Email Options for Receipts",
       "Best Practices for Donation Receipting When Using DonorDock with an Online Fundraising Platform",
       "Sending Receipts in Bulk from Reports",
@@ -374,6 +382,7 @@
     ],
     "Topics > Forms > Online Giving": [
       "Online Giving Overview 💜",
+      "Allow Donors to Split Their Online Gifts",
       "Set Up Online Giving Payment Processing",
       "Create and Customize an Online Giving Form",
       "Manage Online Giving Forms",
@@ -531,6 +540,12 @@
       "url": "https://helpcenter.donordock.com/kb/guide/en/updating-a-stripe-subscription-to-donordock-product-7UytIgsctY/Steps/6020332",
       "category": "Video Guides",
       "summary": "Updating a Stripe Subscription to DonorDock Product\n9/30/2026\nImports\nMigrations\nTraining Video\nvideo\n+\n4\nThis video walks through updating an existing recurring subscription in Stripe so it uses..."
+    },
+    {
+      "title": "Product Updates 12.07.2026",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/product-updates-12-07-2026-zmDX4jyVFL/Steps/6157555",
+      "category": "Product Updates",
+      "summary": "Product Updates 12.07.2026\n12/8/2026\nRelease Notes\n+\n1\nNew features & improvements\nQuickBooks Online Integration Enhancements\nSeveral improvements have been made to the QuickBooks Online integration..."
     },
     {
       "title": "Product Updates 11.24.2026",
@@ -881,6 +896,12 @@
       "summary": "Importing Overview\n8/19/2026\nImports\nMigrations\n+\n2\nDonorDock's Import Tool allows you to bring data into DonorDock in bulk using spreadsheets."
     },
     {
+      "title": "Import Split Gifts into DonorDock",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/import-split-gifts-into-donordock-cE7QVRnXNZ/Steps/6150017",
+      "category": "Topics > Imports",
+      "summary": "Import Split Gifts into DonorDock\n12/2/2026\nGifts\nImports\nSplit Transactions\nTransactions\n+\n4\nIf you are moving to DonorDock from another donor management system, you can import gifts that are..."
+    },
+    {
       "title": "Step-By-Step Importing Guide",
       "url": "https://helpcenter.donordock.com/kb/guide/en/step-by-step-importing-guide-pyxRhml0Rj/Steps/1138606",
       "category": "Topics > Imports",
@@ -935,6 +956,12 @@
       "summary": "Soft Credits Overview\n8/27/2026\nDAF\nGifts\nSoft Credits\nTransactions\n+\n4\nSoft Credits allow your organization to recognize a person or organization for their role in a contribution without increasing..."
     },
     {
+      "title": "Split Transactions Overview 💜",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/split-transactions-overview-hVxtN7OF0n/Steps/6149872",
+      "category": "Topics > Transactions",
+      "summary": "Split Transactions Overview\n12/7/2026\nGifts\nSplit Transactions\nTransactions\n+\n3\nA split transaction in DonorDock lets you divide one donation among multiple funds, campaigns, or appeals."
+    },
+    {
       "title": "Pledges Overview 💜",
       "url": "https://helpcenter.donordock.com/kb/guide/en/pledges-overview-aBfs1qjBSr/Steps/1553092",
       "category": "Topics > Transactions",
@@ -944,7 +971,7 @@
       "title": "Campaigns Overview 💜",
       "url": "https://helpcenter.donordock.com/kb/guide/en/campaigns-overview-KkdK21vYS2/Steps/1116337",
       "category": "Topics > Transactions",
-      "summary": "Campaign Overview\n8/27/2026\nCampaigns\nDesignations\nTransactions\n+\n3\nCampaigns in DonorDock help your organization organize and track larger fundraising initiatives."
+      "summary": "Campaign Overview\n12/9/2026\nCampaigns\nDesignations\nTransactions\n+\n3\nCampaigns in DonorDock help your organization organize and track larger fundraising initiatives."
     },
     {
       "title": "Appeals Overview 💜",
@@ -1067,6 +1094,18 @@
       "summary": "Event Tracking in DonorDock\n8/27/2026\nEvents\nGifts\nTransactions\n+\n3\nEvents are a great way to connect with donors and prospects, share your mission, and support your organization's fundraising goals."
     },
     {
+      "title": "Create and Manage Split Pledges",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/create-and-manage-split-pledges-1AGE5FcNIk/Steps/6156506",
+      "category": "Topics > Transactions",
+      "summary": "Create and Manage Split Pledges\n12/7/2026\nGifts\nPledges\nSplit Transactions\nTransactions\n+\n4\nLike individual gifts, pledges can be split across multiple campaigns, appeals, or funds in DonorDock."
+    },
+    {
+      "title": "Creating and Editing Split Transactions",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/creating-and-editing-split-transactions-uB4csFAtWU/Steps/6149911",
+      "category": "Topics > Transactions",
+      "summary": "Creating and Editing Split Transactions\n12/2/2026\nGifts\nSplit Transactions\nTransactions\n+\n3\nYou can split a gift across multiple campaigns, appeals, or funds directly from the regular gift creation..."
+    },
+    {
       "title": "Online Giving Forms vs. Outreach Forms",
       "url": "https://helpcenter.donordock.com/kb/guide/en/online-giving-forms-vs-outreach-forms-NLSMFte2Du/Steps/6014272",
       "category": "Topics > Forms",
@@ -1076,7 +1115,13 @@
       "title": "Reporting Overview 💜",
       "url": "https://helpcenter.donordock.com/kb/guide/en/reporting-overview-t8j3QSxZZz/Steps/1537018",
       "category": "Topics > Reporting",
-      "summary": "Reporting Overview\n10/9/2026\nReporting\nReports\n+\n2\nDonorDock's reporting tools help you understand the information your organization is tracking and turn that data into useful insights."
+      "summary": "Reporting Overview\n12/9/2026\nReporting\nReports\n+\n2\nDonorDock's reporting tools help you understand the information your organization is tracking and turn that data into useful insights."
+    },
+    {
+      "title": "View and Report on Split Gifts",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/view-and-report-on-split-gifts-0LexW0p1er/Steps/6150035",
+      "category": "Topics > Reporting",
+      "summary": "View and Report on Split Gifts\n12/7/2026\nGift Reports\nGifts\nReporting\nReports\nSplit Transactions\nTransactions\n+\n6\nSplit gifts count as one gift toward a donor's giving history, but the individual..."
     },
     {
       "title": "DonorDock Dashboards Overview 💜",
@@ -1166,25 +1211,25 @@
       "title": "Reporting on DAFpay Gifts in DonorDock",
       "url": "https://helpcenter.donordock.com/kb/guide/en/reporting-on-dafpay-gifts-in-donordock-ellEMRSTeF/Steps/4746589",
       "category": "Topics > Reporting",
-      "summary": "Reporting on Donor Advised Funds (DAFs) and DAFpay Gifts in DonorDock\n9/29/2026\nDAF\nDonor Advised Funds\nGifts\nReporting\nReports\nTransactions\n+\n6\nReporting is a crucial aspect of understanding donor..."
+      "summary": "Reporting on Donor Advised Funds (DAFs) and DAFpay Gifts in DonorDock\n12/9/2026\nDAF\nDonor Advised Funds\nGifts\nReporting\nReports\nTransactions\n+\n6\nReporting is a crucial aspect of understanding donor..."
     },
     {
-      "title": "End of Year Gift Reporting",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/end-of-year-gift-reporting-7lor6jtaHD/Steps/1116366",
+      "title": "End-of-Year Reporting",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/end-of-year-reporting-7lor6jtaHD/Steps/1116366",
       "category": "Topics > Reporting",
-      "summary": "End of Year Gift Reporting\nReporting\n+\n1\nHelpful DonorDock Resources for End of year"
+      "summary": "End-of-Year Reporting\n12/9/2026\nEOY\nReporting\nYear End\n+\n3\nYear-end reporting in DonorDock helps your organization review fundraising activity, identify donors who haven't given again, compare..."
     },
     {
       "title": "Birthdays in Reports",
       "url": "https://helpcenter.donordock.com/kb/guide/en/birthdays-in-reports-D9WzmFEgQj/Steps/3294451",
       "category": "Topics > Reporting",
-      "summary": "Birthdays in Reports\nWhen viewing and creating reports in DonorDock, if you wish to see the listed birthdays of your contacts on the report, you may add the column for DOB to the report via the..."
+      "summary": "Birthdays in Reports\n12/9/2026\nBirthday\nReporting\nReports\n+\n3\nBirthday information can be displayed directly on Contact Reports using the\n\"DOB\"\n(Date of Birth) column."
     },
     {
       "title": "Campaign Reports",
       "url": "https://helpcenter.donordock.com/kb/guide/en/campaign-reports-QM42txdkYr/Steps/1116363",
       "category": "Topics > Reporting",
-      "summary": "Campaign Reports\nCampaigns\nGifts\nReporting\n+\n3\nCampaigns are the objectives that house appeals, funds and grants, spreading the message as to what your organization is raising money for."
+      "summary": "Campaign Reports\n12/9/2026\nCampaigns\nGifts\nReporting\n+\n3\nCampaigns are the objectives that house appeals, funds and grants, spreading the message as to what your organization is raising money for."
     },
     {
       "title": "Creating Labels with DonorDock and Microsoft Office",
@@ -1397,6 +1442,12 @@
       "summary": "Create a New Automation\nTo create a new automation, you may either copy an existing Automaton or build a new Automation from scratch."
     },
     {
+      "title": "How Integrations and Automations Affect Split Gifts",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/how-integrations-and-automations-affect-split-gifts-0ILsS6Fakd/Steps/6156625",
+      "category": "Topics > Integrations",
+      "summary": "How Integrations and Automations Affect Split Gifts\n12/7/2026\nGifts\nIntegrations\nSplit Transactions\nTransactions\n+\n4\nWhen a gift is split across multiple campaigns, appeals, or funds in DonorDock,..."
+    },
+    {
       "title": "MCP Setup",
       "url": "https://helpcenter.donordock.com/kb/guide/en/mcp-setup-57AW2gFDo5/Steps/5966276",
       "category": "Topics > Integrations",
@@ -1448,7 +1499,7 @@
       "title": "QuickBooks Online DonorDock Integration",
       "url": "https://helpcenter.donordock.com/kb/guide/en/quickbooks-online-donordock-integration-ARLK6apcVn/Steps/3853455",
       "category": "Topics > Integrations",
-      "summary": "QuickBooks Online DonorDock Integration\n10/19/2026\nQuickBooks Online is a cloud-based accounting software that allows users to manage finances, track expenses, and generate receipts from anywhere..."
+      "summary": "QuickBooks Online DonorDock Integration\n12/8/2026\nQuickBooks Online is a cloud-based accounting software that allows users to manage finances, track expenses, and generate receipts from anywhere..."
     },
     {
       "title": "Installing QuickBooks Online in Integration Builder",
@@ -1817,6 +1868,12 @@
       "summary": "Receipts Overview\n8/27/2026\nGifts\nReceipts\nThank yous\nTransactions\n+\n4\nReceipts acknowledge the contribution your organization received from a donor."
     },
     {
+      "title": "Split Gift Details in Receipts",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/split-gift-details-in-receipts-FJdlRu3BoP/Steps/6156383",
+      "category": "Topics > Donor Communications > Receipts",
+      "summary": "Split Gift Details in Receipts\n12/7/2026\nGifts\nReceipts\nSplit Transactions\nTemplates\nTransactions\n+\n5\nSplit gifts follow the same receipting process as regular gifts, whether receipts are sent..."
+    },
+    {
       "title": "Setting Email Options for Receipts",
       "url": "https://helpcenter.donordock.com/kb/guide/en/setting-email-options-for-receipts-VbvJ4gyNsy/Steps/3073171",
       "category": "Topics > Donor Communications > Receipts",
@@ -1964,7 +2021,7 @@
       "title": "Sharing Sent Outreach Emails with a Public URL",
       "url": "https://helpcenter.donordock.com/kb/guide/en/sharing-sent-outreach-emails-with-a-public-url-MoFNJI4JdI/Steps/1680959",
       "category": "Topics > Donor Communications > Emails",
-      "summary": "Sharing Sent Outreach Emails with a Public URL\n9/4/2026\nEmail Marketing\nResend Email\n+\n2\nWhen you send a bulk Outreach Email, DonorDock automatically creates a browser-based version of the message."
+      "summary": "Sharing Sent Outreach Emails with a Public URL\n12/8/2026\nEmail Marketing\nResend Email\n+\n2\nWhen you send a bulk Outreach Email, DonorDock automatically creates a browser-based version of the message."
     },
     {
       "title": "Tracking Emails Sent Outside of DonorDock",
@@ -2343,6 +2400,12 @@
       "url": "https://helpcenter.donordock.com/kb/guide/en/online-giving-overview-oigm9umSjA/Steps/1116318",
       "category": "Topics > Forms > Online Giving",
       "summary": "Online Giving Overview\n9/30/2026\nGiving Pages\nOnline Giving\nPayment Page\n+\n3\nDonorDock Online Giving Forms let your organization collect donations and other payments online while automatically..."
+    },
+    {
+      "title": "Allow Donors to Split Their Online Gifts",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/allow-donors-to-split-their-online-gifts-53XDiKvdT1/Steps/6150002",
+      "category": "Topics > Forms > Online Giving",
+      "summary": "Allow Donors to Split Their Online Gifts\n12/2/2026\nGifts\nSplit Transactions\nTransactions\n+\n3\nYou can let donors split their online gifts across multiple funds directly from your DonorDock giving..."
     },
     {
       "title": "Set Up Online Giving Payment Processing",
