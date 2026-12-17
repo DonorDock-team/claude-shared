@@ -1,0 +1,56 @@
+S='shots/'
+CMP_CHIPS=[('n','Every feature included'),('n','Unlimited contacts'),('n','Live in about 3 weeks')]
+PAGES={
+'/':dict(slug='home',eb='Donor management platform',h='Manage your nonprofit in [one place].',chips=[('crm','CRM'),('out','Email and text'),('give','Giving pages'),('pm','Projects')],shot=S+'actions.png'),
+'/pricing':dict(slug='pricing',eb='Pricing',h='[Every feature] included.',chips=[('n','Unlimited users'),('n','Unlimited contacts')],shot=S+'dash.png',price=True),
+'/crm':dict(slug='crm',eb='Nonprofit CRM',h='The nonprofit CRM built for [growing teams]',chips=[('crm','Donor profiles'),('crm','Gifts and pledges'),('crm','Reports'),('crm','Unlimited contacts')],shot=S+'contact.png'),
+'/donor-outreach':dict(slug='donor-outreach',eb='Donor outreach',h='Donor outreach that feels [personal]',chips=[('out','Email'),('out','Text messaging'),('out','Journeys'),('out','Smart Nudges')],shot=S+'email.png'),
+'/online-giving':dict(slug='online-giving',eb='Online giving',h='Raise more with beautiful [giving pages]',chips=[('give','Giving pages'),('give','Recurring gifts'),('give','Forms'),('give','QR codes')],shot=S+'gpage.png'),
+'/project-management':dict(slug='project-management',eb='Project management',h='Project management built into [your CRM]',chips=[('pm','Action Board'),('pm','Project boards'),('pm','Ask pipelines'),('pm','Smart Nudges')],shot=S+'projects.png'),
+'/otto':dict(slug='otto',eb='Otto, the AI inside DonorDock',h='Meet Otto, your extra [fundraising arm]',chips=[('otto','Drafts notes'),('otto','Spots lapsing donors'),('otto','Suggests next steps')],shot=S+'contact.png',otto='Otto-waving.png',lft=700),
+'/mcp':dict(slug='mcp',eb='DonorDock MCP',h='Your donor data, right inside [your AI]',chips=[('n','Claude'),('n','ChatGPT'),('n','Gemini'),('otto','No code')],shot=S+'report.png'),
+'/features-overview':dict(slug='features',eb='Features',h='Plan, act and track, [all in one place]',chips=[('crm','CRM'),('out','Outreach'),('give','Online giving'),('pm','Projects')],shot=S+'dash.png'),
+'/what-is-donordock':dict(slug='what-is-donordock',eb='What is DonorDock?',h='Your fundraising, [all in one place]',chips=[('crm','CRM'),('out','Email and text'),('give','Giving pages'),('pm','Reporting')],shot=S+'contact.png'),
+'/tour':dict(slug='tour',eb='Product tour',h='Take a tour of [DonorDock]',sub='Click through the real app, no sign-up needed.',shot=S+'actions.png'),
+'/demo':dict(slug='demo',theme='deep',eb='15-minute discovery call',h="Let's see if DonorDock [fits your team]",chips=[('n','Talk with a fundraising specialist'),('n','Built around your organization')],shot=S+'dash.png'),
+'/about':dict(slug='about',theme='deep',variant='stats',eb='About DonorDock',h='Equipping nonprofits to [further their mission]',stats=[('8,100+','users trust DonorDock'),('$7B+','in gifts tracked'),('Since 2017','built for growing nonprofits')]),
+'/contact':dict(slug='contact',eb='Contact',h='Talk with [our team]',sub='Monday to Friday, 8 to 5 Central. The right person will get back to you.',shot=S+'convos.png'),
+'/careers':dict(slug='careers',theme='deep',variant='cards',eb='Careers',h='Build a career that [makes a difference]',cards=[('otto','Our values','Transparency and simplicity'),('crm','How we work','Versatile, empathetic, confident'),('out','Who we serve','Growing nonprofits doing good work')]),
+'/compare':dict(slug='compare',eb='Compare',h='Compare DonorDock to [other nonprofit CRMs]',chips=CMP_CHIPS,shot=S+'actions.png'),
+'/integrations':dict(slug='integrations',eb='Integrations',h='Connect DonorDock to [the tools you use]',chips=[('n','Payments'),('n','Accounting'),('n','AI tools'),('n','5,000+ apps through Zapier')],shot=S+'integrations.png'),
+'/onboarding':dict(slug='onboarding',eb='Premium onboarding',h='Get up and running with [your own onboarding team]',chips=[('n','Data migration'),('n','Workflow setup'),('n','Team training')],shot=S+'imports.png'),
+'/convince-your-team':dict(slug='convince-your-team',eb='Make the case for DonorDock',h='Your fundraising, [all in one place]',sub='Share this page with anyone who needs convincing.',shot=S+'dash.png'),
+'/smart-steward-method':dict(slug='smart-steward-method',variant='steps',eb='The Smart Steward Method',h='A framework for lasting [donor relationships]',steps=[('Evaluate','See where each donor stands'),('Establish','Set the next touchpoint'),('Execute','Follow through, every time')]),
+'/automation-assessment':dict(slug='automation-assessment',eb='Free automation assessment',h="Find your nonprofit's [automation level]",chips=[('n','Free'),('n','A few quick questions'),('n','Next steps for your level')],shot=S+'workflow.png'),
+'/consolidate-tools':dict(slug='consolidate-tools',variant='cards',eb='A 2-minute check-up',h='Is your [fundraising stack] tangled?',cards=[('crm','Donor data','A CRM plus three spreadsheets'),('out','Outreach','A separate email tool'),('give','Giving','A giving page that does not sync')]),
+'/fundraising-bootcamp':dict(slug='fundraising-bootcamp',eb='Free 7-day email course',h='Focus your fundraising in just [7 days]',chips=[('n','Seven short lessons'),('n','Free'),('n','Join 14,877 fundraisers')],shot=S+'esum.png'),
+'/articles':dict(slug='articles',variant='cards',eb='Articles',h='Fundraising ideas you can [use this week]',cards=[('give','Fundraising ideas','101 nonprofit fundraising ideas in 10 categories'),('crm','Donor retention','Donor retention strategies that stop the erosion'),('pm','Choosing a CRM','Best nonprofit CRM 2026: 11 platforms compared')]),
+'/tools':dict(slug='tools',variant='cards',eb='Free tools',h='Free fundraising tools for [nonprofit teams]',cards=[('out','Checklist','Email appeal checklist'),('give','Guide','Year-end fundraising guide'),('pm','Template','Fundraising call scripts')]),
+'/webinars-events':dict(slug='webinars',variant='cards',eb='Webinars and events',h='Fundraising webinars, [live and on demand]',cards=[('otto','Live','Monthly fundraising strategy sessions'),('crm','On demand','Watch any past session'),('out','Product','Get more out of DonorDock')]),
+'/academy':dict(slug='academy',variant='cards',eb='DonorDock Academy',h='Learn DonorDock [your way]',cards=[('crm','Live','DonorDock 101 crash course'),('out','Every Wednesday','Drop-in Q&A'),('pm','Self-paced','The 101 video course')]),
+'/customer-success':dict(slug='customer-success',eb='Customer stories',h='Customer [success stories]',sub='How growing nonprofit teams keep donors close and raise more.',shot=S+'contact.png'),
+'/solutions-overview':dict(slug='solutions',variant='cards',eb='Solutions',h='Every fundraising challenge has [a solution]',cards=[('crm','Donor retention','Keep more donors every year'),('pm','Major gifts','Move every ask forward'),('give','Year-end','Plan your biggest month')]),
+'/success-partners':dict(slug='success-partners',variant='cards',eb='Preferred partners',h='Get expert help from [partners we trust]',cards=[('otto','Consultants','Fundraising strategy and coaching'),('out','Agencies','Storytelling and design'),('crm','Tech partners','Get more out of your tools')]),
+'/partners':dict(slug='partners',theme='deep',eb='Partner program',h='Partner with [DonorDock]',sub='For consultants, coaches, agencies and advisors who help nonprofits grow.',variant='stats',stats=[('8,100+','users trust DonorDock'),('4.8 out of 5','rated on G2'),('3 weeks','to go live, for most teams')]),
+'/faq':dict(slug='faq',variant='cards',eb='FAQ',h='Frequently asked [questions]',cards=[('crm','CRM','Can we import our donor data?'),('give','Online giving','What does online giving cost?'),('pm','Getting started','How long until we are live?')]),
+'/ai-approach':dict(slug='ai-approach',theme='deep',variant='cards',eb='Our approach to AI',h='Human first. [Always.]',cards=[('otto','Human first','A person decides before anything reaches a donor'),('otto','Purposeful','AI only where it serves your mission'),('otto','Your data','We never sell donor data')]),
+'default':dict(slug='default',eb='DonorDock',h='Your fundraising, [all in one place]',chips=[('crm','CRM'),('out','Email and text'),('give','Giving pages'),('pm','Projects')],shot=S+'actions.png'),
+}
+COMPARE={
+'/compare/bloomerang-vs-donordock':('Bloomerang','actions'),
+'/compare/donorperfect-vs-donordock':('DonorPerfect','contact'),
+'/compare/etapestry-vs-donordock':('eTapestry','dash'),
+'/compare/givebutter-vs-donordock':('Givebutter','gpage'),
+'/compare/little-green-light-vs-donordock':('Little Green Light','actions'),
+'/compare/neon-crm-vs-donordock':('Neon CRM','contact'),
+'/compare/network-for-good-vs-donordock':('Network for Good','email'),
+'/compare/salsa-crm-engage-vs-donordock':('Salsa','journey'),
+'/compare/spreadsheets-vs-donordock':('spreadsheets','report'),
+'/compare/salesforce-npsp-vs-donordock':('Salesforce NPSP','dash'),
+'/compare/salesforce-nonprofit-cloud-vs-donordock':('Nonprofit Cloud','actions'),
+'/compare/andar-vs-donordock':('Andar','contact'),
+}
+for p,(name,shot) in COMPARE.items():
+    eb=('Spreadsheet alternative' if name=='spreadsheets' else f'{name} alternative')
+    slug='compare-'+p.split('/')[-1].replace('-vs-donordock','')
+    PAGES[p]=dict(slug=slug,eb=eb,h=f'DonorDock vs [{name}]',chips=CMP_CHIPS,shot=S+shot+'.png')
