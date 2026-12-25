@@ -3,18 +3,18 @@
     "name": "DonorDock Website",
     "base_url": "https://www.donordock.com",
     "source": "https://www.donordock.com/sitemap.xml",
-    "scraped_at": "2026-12-18T16:15:49Z",
-    "total_pages": 626,
+    "scraped_at": "2026-12-25T17:25:26Z",
+    "total_pages": 631,
     "total_sections": 7
   },
   "section_index": {
-    "articles": 322,
-    "compare": 9,
-    "core": 85,
+    "articles": 324,
+    "compare": 12,
+    "core": 86,
     "features": 85,
     "integrations": 63,
     "success-stories": 15,
-    "tools": 47
+    "tools": 46
   },
   "pages": [
     {
@@ -342,12 +342,6 @@
       "section": "articles"
     },
     {
-      "url": "https://www.donordock.com/articles/beyond-the-donation-episode-36-03d16",
-      "title": "Ep. 36 | Innovative Nonprofit Storytelling with Carly Euler [DUPLICATE]",
-      "description": "Join Val and Carly on Beyond the Donation as they chat about good nonprofit storytelling. They'll discuss the importance of storytelling in the nonprofit sphere, ethical considerations and how to use digital platforms to share impactful and authentic narratives.",
-      "section": "articles"
-    },
-    {
       "url": "https://www.donordock.com/articles/beyond-the-donation-episode-37",
       "title": "Ep. 37 | Trusting the Process for Nonprofit Growth - An Interview with the Calloway Stern Group",
       "description": "In this episode of Beyond the Donation, Matt Bitzegaio talks with Katy Calloway and Daniel Stern about nonprofit growth. They discuss fundraising, board governance, fiscal sponsorships, and the importance of patience and persistence for nonprofit success.",
@@ -428,7 +422,7 @@
     {
       "url": "https://www.donordock.com/articles/blackbaud-alternatives",
       "title": "8 Blackbaud alternatives for nonprofits ready to right-size",
-      "description": "Eight Blackbaud alternatives compared, including what changes when you leave quote-only enterprise pricing and separately-quoted implementation behind.",
+      "description": "Eight Blackbaud alternatives compared on real yearly cost, plus what to ask about the move: who handles the migration, how long it takes, what it costs.",
       "section": "articles"
     },
     {
@@ -552,6 +546,12 @@
       "section": "articles"
     },
     {
+      "url": "https://www.donordock.com/articles/difficult-conversations-with-donors",
+      "title": "Stop Defending: Handle Difficult Conversations With Donors",
+      "description": "When a major donor pulls back or a board member pushes, don't defend. Use this six-step guide and scripts to handle difficult conversations with donors calmly.",
+      "section": "articles"
+    },
+    {
       "url": "https://www.donordock.com/articles/donation-page-best-practices",
       "title": "Donation Page Optimization: Best Practices for Nonprofit Fundraising",
       "description": "Increase online giving and improve user experience with tips for optimizing your nonprofit's donation page. Learn how to create compelling donation pages.",
@@ -609,6 +609,12 @@
       "url": "https://www.donordock.com/articles/donor-engagement-strategies-relationships-beat-reach",
       "title": "Donor Engagement Strategies: Why Relationships Beat Reach",
       "description": "Posts rarely convert alone. These donor engagement strategies build one-to-one relationships before the ask and track the touchpoints behind second gifts.",
+      "section": "articles"
+    },
+    {
+      "url": "https://www.donordock.com/articles/donor-giving-anniversaries",
+      "title": "Donor Giving Anniversaries: A 6-Step Plan + Templates",
+      "description": "A donor giving anniversary is a no-ask moment to show impact. Use this 6-step plan and copy-ready templates for first-gift and monthly donor anniversaries.",
       "section": "articles"
     },
     {
@@ -783,6 +789,12 @@
       "url": "https://www.donordock.com/articles/fundraising-automation",
       "title": "The Human Equation: Balancing Automation and Human Relationships in Nonprofit Fundraising",
       "description": "This blog explores the balance between automation and human connection in nonprofit fundraising. It highlights strategies for maintaining genuine donor relationships while leveraging tools like DonorDock CRM to scale efforts.",
+      "section": "articles"
+    },
+    {
+      "url": "https://www.donordock.com/articles/fundraising-event-roi",
+      "title": "Fundraising Event ROI: Count Hours, Not Just Tickets",
+      "description": "Fundraising event ROI looks different once staff and volunteer hours count. Learn to measure an event's real return and whether to keep, fix, or retire it.",
       "section": "articles"
     },
     {
@@ -1160,7 +1172,7 @@
     {
       "url": "https://www.donordock.com/articles/little-green-light-alternatives",
       "title": "8 Little Green Light alternatives for growing nonprofits",
-      "description": "Eight Little Green Light alternatives, and a close look at when a low subscription stops being the cheapest option once you count the tools bolted onto it.",
+      "description": "Eight Little Green Light alternatives compared, with a quick way to tell if you've outgrown it and what to ask about moving your donor data over.",
       "section": "articles"
     },
     {
@@ -1220,13 +1232,13 @@
     {
       "url": "https://www.donordock.com/articles/neon-crm-alternatives",
       "title": "8 Neon CRM alternatives for nonprofits in 2026",
-      "description": "Eight Neon CRM alternatives compared, with a clear look at how suite pricing and add-on percentages change what you actually pay each year.",
+      "description": "Eight Neon CRM alternatives compared on what you'd really pay each year, plus how to export your data from Neon and what to ask each vendor about the move.",
       "section": "articles"
     },
     {
       "url": "https://www.donordock.com/articles/network-for-good-alternatives",
       "title": "Network for Good alternatives: 8 platforms to compare before you renew",
-      "description": "Network for Good is now a Bonterra product with quoted pricing. Compare eight alternatives on published prices, platform fees, and who each one fits best.",
+      "description": "Network for Good is now part of Bonterra. Compare eight alternatives on yearly cost, and see how to export your contacts and gifts before you switch.",
       "section": "articles"
     },
     {
@@ -1880,7 +1892,7 @@
     {
       "url": "https://www.donordock.com/articles/why-your-crm-choice-matters",
       "title": "Why Your CRM Choice Matters",
-      "description": "Compare Bloomerang, Givebutter, and DonorDock to find the right nonprofit CRM for small teams. Learn the difference between impact metrics and stewardship data, and choose a system that actually helps you build donor relationships.",
+      "description": "Compare Bloomerang, Givebutter, and DonorDock to find the right nonprofit CRM for growing teams. Learn the difference between impact metrics and stewardship data, and choose a system that actually helps you build donor relationships.",
       "section": "articles"
     },
     {
@@ -1950,93 +1962,111 @@
       "section": "articles"
     },
     {
+      "url": "https://www.donordock.com/compare/andar-vs-donordock",
+      "title": "Andar alternative for local United Ways | DonorDock",
+      "description": "Looking for an Andar alternative? See how DonorDock and Andar/360 compare on pricing, setup, workplace pledges and designations for growing United Ways.",
+      "section": "compare"
+    },
+    {
       "url": "https://www.donordock.com/compare/bloomerang-vs-donordock",
-      "title": "Bloomerang vs DonorDock: Nonprofit CRM Comparison",
-      "description": "Compare Bloomerang and DonorDock side by side. See how DonorDock’s all-in-one CRM with unlimited contacts, AI tools, and daily action features stacks up against Bloomerang’s retention-focused platform.",
+      "title": "Bloomerang vs DonorDock: Donor management CRM comparison",
+      "description": "Bloomerang shows retention scores. DonorDock shows who to thank, call and follow up with today, with CRM, email and text in one platform. Compare them here.",
       "section": "compare"
     },
     {
       "url": "https://www.donordock.com/compare/donorperfect-vs-donordock",
-      "title": "DonorPerfect vs DonorDock: donor management CRM comparison",
-      "description": "Both platforms help nonprofits manage donors and fundraise, but DonorDock is a more affordable option and voted \"Easiest Setup.\" Compare DonorPerfect to DonorDock to find the right fit for you.",
+      "title": "DonorPerfect vs DonorDock: Donor management CRM comparison",
+      "description": "Compare DonorPerfect and DonorDock side by side. DonorDock gives your whole team donors, giving, email and text in one easy-to-use platform, from $500/month.",
       "section": "compare"
     },
     {
       "url": "https://www.donordock.com/compare/etapestry-vs-donordock",
-      "title": "Blackbaud Etapestry vs DonorDock: donor management CRM comparison",
-      "description": "Both platforms help nonprofits manage donors, but DonorDock is a more affordable option and voted \"Easiest Setup.\" Compare eTapestry to DonorDock to find the right fit for you.",
+      "title": "eTapestry vs DonorDock: Donor management CRM comparison",
+      "description": "Moving off Blackbaud eTapestry? See what switching involves, from exporting accounts and gifts to a guided migration, with most teams live in about 3 weeks.",
       "section": "compare"
     },
     {
       "url": "https://www.donordock.com/compare/givebutter-vs-donordock",
-      "title": "Givebutter vs DonorDock",
-      "description": "Both platforms help nonprofits manage donors and fundraise, but DonorDock is a more affordable option and voted \"Easiest Setup.\" Compare Givebutter to DonorDock to find the right fit for you.",
+      "title": "Givebutter vs DonorDock: Donor management CRM comparison",
+      "description": "Givebutter is great for one-time campaigns and events. DonorDock is a full CRM that turns every gift into a lasting donor relationship. See how they compare.",
       "section": "compare"
     },
     {
       "url": "https://www.donordock.com/compare/little-green-light-vs-donordock",
-      "title": "The best Little Green Light alternative: DonorDock",
-      "description": "Let's compare DonorDock and Little Green Light reviews and features to find out which donor management and donor outreach system is the best for your nonprofit!",
+      "title": "Little Green Light vs DonorDock: Nonprofit CRM comparison",
+      "description": "Compare Little Green Light and DonorDock on donor management, giving pages and email. DonorDock adds a modern interface and an Action Board for daily follow-up.",
       "section": "compare"
     },
     {
       "url": "https://www.donordock.com/compare/neon-crm-vs-donordock",
-      "title": "Neon CRM vs DonorDock: donor management comparison",
-      "description": "Both platforms help nonprofits manage donors and fundraise, but DonorDock is a more affordable option and voted \"Easiest Setup.\" Compare Neon to DonorDock and find the right fit for you.",
+      "title": "Neon CRM vs DonorDock: Donor management CRM comparison",
+      "description": "Compare Neon CRM and DonorDock on donor management, online giving and outreach, and see which nonprofit CRM is easier to learn and ready for your whole team.",
       "section": "compare"
     },
     {
       "url": "https://www.donordock.com/compare/network-for-good-vs-donordock",
-      "title": "Best Network for Good alternative: DonorDock",
-      "description": "Moving from Network for Good? See what the switch involves, from data export to pricing, and why growing and mid-sized nonprofits choose DonorDock.",
+      "title": "Network for Good vs DonorDock: Nonprofit CRM comparison",
+      "description": "Moving from Network for Good? See what the switch involves, from data export to pricing, and why growing nonprofit teams choose DonorDock for donors and giving.",
+      "section": "compare"
+    },
+    {
+      "url": "https://www.donordock.com/compare/salesforce-nonprofit-cloud-vs-donordock",
+      "title": "Salesforce Nonprofit Cloud alternative | DonorDock",
+      "description": "Compare DonorDock and Salesforce Nonprofit Cloud on setup, total cost and everyday ease, and see which donor management platform fits your growing team best.",
+      "section": "compare"
+    },
+    {
+      "url": "https://www.donordock.com/compare/salesforce-npsp-vs-donordock",
+      "title": "Salesforce NPSP alternative for nonprofits | DonorDock",
+      "description": "Moving off Salesforce NPSP? Compare DonorDock and NPSP on setup, cost and everyday ease, and see why growing teams choose a platform that's ready on day one.",
       "section": "compare"
     },
     {
       "url": "https://www.donordock.com/compare/salsa-crm-engage-vs-donordock",
-      "title": "Salsa CRM + Engage vs DonorDock: donor management CRM comparison",
-      "description": "Both platforms help nonprofits manage donors and fundraise, but DonorDock is a more affordable option and voted \"Easiest Setup.\" Compare Salsa to DonorDock and find the right fit for you.",
+      "title": "Salsa CRM and Engage vs DonorDock: Nonprofit CRM comparison",
+      "description": "Moving off Salsa CRM and Salsa Engage? DonorDock gives you donor management, online giving and email in one platform, with every feature included. Compare them.",
       "section": "compare"
     },
     {
       "url": "https://www.donordock.com/compare/spreadsheets-vs-donordock",
-      "title": "Spreadsheets vs DonorDock: Move Your Donor Data",
-      "description": "Moving from spreadsheets to a donor CRM: what breaks, what you keep, and how migration works. Compared side by side with DonorDock at $500/month.",
+      "title": "Spreadsheets vs DonorDock: Move your donor data to a CRM",
+      "description": "Moving from spreadsheets to a donor CRM: what breaks, what you keep, and how migration works. Compared side by side with DonorDock, starting at $500/month.",
       "section": "compare"
     },
     {
       "url": "https://www.donordock.com",
-      "title": "The Donor Development Platform for Growing Nonprofits | DonorDock",
-      "description": "Steward donor relationships with an easy-to-use nonprofit CRM with email, text, project management, and giving pages all in one place.",
+      "title": "DonorDock: Donor management platform for growing nonprofits",
+      "description": "Manage donors, email and text, giving pages and projects in one place. DonorDock is the easy-to-use nonprofit CRM, starting at $500/month with unlimited users.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/about",
-      "title": "About DonorDock | All-in-One Donor Management Platform",
-      "description": "Trusted by 8,100+ users to track $6B+ in gifts. One plan at $500/month: CRM, online giving, email and text, built for growing nonprofits.",
+      "title": "About DonorDock: Donor management for growing nonprofits",
+      "description": "Since 2017, DonorDock has helped growing nonprofits keep donors close. Today 8,100+ users track $7B+ in gifts on our all-in-one donor management platform.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/academy",
-      "title": "DonorDock Academy",
-      "description": "Training to help you succeed with DonorDock: An all-in-one fundraising tool built for small to mid-sized nonprofits!",
+      "title": "DonorDock Academy: Live training and the 101 course",
+      "description": "Free DonorDock training for customers: a live 101 crash course, a weekly drop-in Q&A, monthly deep dives and a self-paced video course you can start anytime.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/ai-approach",
-      "title": "DonorDock's Approach to AI | Human-First AI for Nonprofits",
-      "description": "How DonorDock thinks about AI: human first, purposeful by design, and built to give lean nonprofit teams time back for donor relationships.",
+      "title": "Our approach to AI: Human first, always | DonorDock",
+      "description": "How DonorDock thinks about AI: human first, purposeful by design, and we never sell donor data. See where we use AI today and the line we won't cross.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/articles",
-      "title": "DonorDock Articles and Blog",
-      "description": "Take your nonprofit to the next level with best practice advice on raising funds, engaging with donors, and donor management.",
+      "title": "Fundraising articles and how-tos for nonprofits | DonorDock",
+      "description": "Practical how-tos on donor retention, appeals, year-end giving and online fundraising for growing nonprofits, with new ideas your team can put to use this week.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/automation-assessment",
-      "title": "Automation Assessment",
-      "description": "Discover how to elevate your nonprofit’s efficiency with the Automation Levels. Learn to streamline processes, enhance donor engagement, and optimize your organization’s impact through advanced automation techniques. Take your nonprofit to the next level today!",
+      "title": "Nonprofit automation assessment: Find your level | DonorDock",
+      "description": "Answer a few quick questions to see your nonprofit's automation level, then get next steps built for your level to save time and keep more of your donors.",
       "section": "core"
     },
     {
@@ -2059,212 +2089,212 @@
     },
     {
       "url": "https://www.donordock.com/beyond-the-donation-podcast",
-      "title": "Beyond The Donation",
-      "description": "The podcast for nonprofit leaders who know fundraising success goes beyond just the ask. Each episode cuts through the fluff and dives into the real work behind revenue: leading teams, optimizing operations, and creating systems that scale impact.",
+      "title": "Beyond the Donation: a podcast for nonprofit leaders | DonorDock",
+      "description": "The podcast for nonprofit leaders who know fundraising success goes beyond the ask: leading teams, tightening operations and building systems that grow impact.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/careers",
-      "title": "Careers at DonorDock",
-      "description": "Looking to work with a fast-growing company that values its employees and customers? DonorDock is rated #1 on the G2 momentum grid!",
+      "title": "Careers at DonorDock: Build tools that help nonprofits",
+      "description": "Join DonorDock's remote team and help growing nonprofits build stronger donor relationships. Read the values that guide how we work and see our open roles.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/compare",
-      "title": "DonorDock vs Other Nonprofit CRMs | Platform Comparisons",
-      "description": "See how DonorDock compares to popular nonprofit CRM platforms. One plan at $500/month includes CRM, email, online giving, text, project management, and AI.",
+      "title": "Compare nonprofit CRMs: DonorDock vs the alternatives",
+      "description": "See how DonorDock compares with Bloomerang, DonorPerfect, Neon, Salesforce and more. Every feature included, starting at $500/month, live in about 3 weeks.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/consolidate-tools",
-      "title": "How Tangled Is Your Fundraising Stack? | DonorDock",
+      "title": "Nonprofit tool consolidation quiz: Untangle your stack",
       "description": "Take our free 2-minute quiz to see how many tools your nonprofit juggles for fundraising and donor data, and how much time consolidating could save your team.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/contact",
-      "title": "DonorDock: Contact us",
-      "description": "Have questions or need help? Reach out to our award-winning customer support team or chat with a product expert to get your questions answered.",
+      "title": "Contact DonorDock: Talk with our nonprofit CRM team",
+      "description": "Questions about DonorDock? Send us a message or call (701) 639-0812 and the right person will get back to you. We're here Monday to Friday, 8 to 5 Central.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/convince-your-team",
-      "title": "Convince Your Team to Switch to DonorDock",
-      "description": "Show your team how an all-in-one donor management platform built for growing nonprofits can replace multiple tools. One plan, $500/month, everything included.",
+      "title": "Make the case for DonorDock: Share this with your team",
+      "description": "Everything your team needs to say yes: one platform for donors, email, giving and reporting. Unlimited users and contacts and every feature, from $500/month.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/crm",
-      "title": "DonorDock CRM | Donor Management for Growing Nonprofit Teams",
-      "description": "Flat $500/month, 5 users included, unlimited contact records. Track donor data, giving history, and team activity in one CRM for growing nonprofits.",
+      "title": "Nonprofit CRM for growing fundraising teams | DonorDock",
+      "description": "Every contact, gift and conversation lives on one donor record. DonorDock's nonprofit CRM starts at $500/month with unlimited users and contacts. Take a look.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/customer-success",
-      "title": "DonorDock Customer Success",
-      "description": "Real stories of real nonprofits' successes in raising funds, managing donations, and engaging donors.",
+      "title": "Customer success stories from growing nonprofits | DonorDock",
+      "description": "See how growing nonprofit teams use DonorDock to keep donors close, cut busywork and raise more for the work that matters. Real stories from real customers.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/demo",
-      "title": "Nonprofit Donor Management: See DonorDock in action!",
-      "description": "Get a live demo and learn how your nonprofit can benefit from a simple donor management CRM, beautiful giving pages, and donor outreach with email marketing.",
+      "title": "Book a 15-minute discovery call | DonorDock nonprofit CRM",
+      "description": "Book a 15-minute call with a DonorDock fundraising specialist and see how donor management, giving pages and email outreach in one place fit your nonprofit.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/donor-outreach",
-      "title": "Nonprofit Email Marketing & Donor Outreach | DonorDock",
-      "description": "Simplify your nonprofit email marketing with DonorDock's built-in email builder, automation journeys, text messaging, and AI-powered content tools. Design, send, and track donor communications all in one platform.",
+      "title": "Nonprofit email marketing and donor outreach | DonorDock",
+      "description": "Send donor emails, text messages and automated journeys from the same place your donor data lives, so you reach every supporter at the right time.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/donor-privacy-policy",
-      "title": "Donor Privacy Policy",
-      "description": "Get all of your questions answered about DonorDock's terms, conditions, an privacy policy",
+      "title": "Donor privacy policy | DonorDock",
+      "description": "How DonorDock handles donor information when you give or sign up through a nonprofit's DonorDock-hosted donation page or form.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/donor-terms-conditions",
-      "title": "Donor Terms, Conditions, & Privacy Policy",
-      "description": "Get all of your questions answered about DonorDock's terms, conditions, an privacy policy",
+      "title": "Donor terms and conditions | DonorDock",
+      "description": "The terms that apply when you give or sign up through a nonprofit's DonorDock-hosted donation page or form.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/donorkeeper",
-      "title": "Donor Keeper",
-      "description": "Sign up for DonorDock’s free 7-day Fundraising Bootcamp email series and get 8 hours of actionable videos, tools, and strategies to focus your fundraising. Save time, and build stronger donor relationships, delivered straight to your inbox.",
+      "title": "Donor Keeper: the stewardship game | DonorDock",
+      "description": "Donor Keeper was our April Fools stewardship game. The joke was real: lapsing donors and messy data are exactly what DonorDock helps growing nonprofits fix.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/faq",
-      "title": "DonorDock FAQ",
-      "description": "Get your frequently asked questions answered about our comprehensive Donor Management CRM, Online Giving pages, and Donor Outreach system built for small to medium-sized nonprofits.",
+      "title": "DonorDock FAQ: CRM, online giving, pricing and setup",
+      "description": "Answers to common questions about DonorDock's donor management CRM, online giving pages, email outreach and project management for growing nonprofits.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/features-overview",
-      "title": "DonorDock Features | CRM, Email, Giving, Text, AI, and More",
-      "description": "All-in-One Platform – Online Giving: donation forms, giving pages, ticket sales. Donor management CRM: donor tracking, gift tracking, activity tracking, volunteer tracking. Donor Outreach: email marketing, text-to-donate, scan-to-give.",
+      "title": "Nonprofit CRM features: CRM, giving and outreach | DonorDock",
+      "description": "See every DonorDock feature: donor management, online giving, email and text outreach, project management and AI, all included for growing nonprofit teams.",
+      "section": "core"
+    },
+    {
+      "url": "https://www.donordock.com/from-gifts-to-growth",
+      "title": "From Gifts to Growth: Donor data for your annual fund | DonorDock",
+      "description": "Join T. Clay Buck, CFRE, and Kate Kramer for three free webinars on using donor data to strengthen your annual fundraising. Wednesdays, Jan 27 to Feb 24, 2pm ET.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/fundraising-bootcamp",
-      "title": "Free 7-Day Fundraising Bootcamp Email Series | DonorDock",
-      "description": "Sign up for DonorDock’s free 7-day Fundraising Bootcamp email series and get 8 hours of actionable videos, tools, and strategies to focus your fundraising. Save time, and build stronger donor relationships, delivered straight to your inbox.",
-      "section": "core"
-    },
-    {
-      "url": "https://www.donordock.com/home-new",
-      "title": "Home New",
-      "description": "Steward donor relationships with an easy-to-use nonprofit CRM with email, text, project management, and giving pages all in one place.",
+      "title": "Free 7-day fundraising bootcamp email series | DonorDock",
+      "description": "Get the free 7-day Fundraising Bootcamp: seven short email lessons on how to raise more and keep your donors. Join 14,000+ fundraisers on our weekly list.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/integrations",
-      "title": "DonorDock integrates with your favorite tools!",
-      "description": "Everything you need to fundraise, track donations, and engage with your donors. And best of all, we integrate with all your favorite tools!",
+      "title": "DonorDock integrations: Giving, payments, accounting and AI",
+      "description": "Connect DonorDock to the tools you already use, with direct integrations for giving, payments, accounting and AI, plus 5,000+ more apps through Zapier.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/links",
-      "title": "DonorDock Social Links",
-      "description": "All the links we share on social, collected for ease of use.",
+      "title": "Links from our social posts | DonorDock",
+      "description": "The podcasts, free tools and demos we share on social, all in one place for growing nonprofits.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/mcp",
-      "title": "DonorDock MCP: Your Donor Data, Inside Your AI",
-      "description": "The DonorDock MCP connects your live donor data to AI tools like Claude and ChatGPT. Ask, draft, and update records in plain language. No code, no exports.",
+      "title": "DonorDock MCP: Your donor data, right inside your AI",
+      "description": "Connect DonorDock to Claude, ChatGPT or Gemini. Ask about donors, draft notes and update records in plain language with live donor data. No code, no exports.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/onboarding",
-      "title": "DonorDock Onboarding | Switch in Days, Not Months",
-      "description": "Switching to DonorDock is simple! Find out how easy it is to import your data to an all-in-one fundraising tool built for small to mid-sized nonprofits.",
+      "title": "Premium onboarding: Live on DonorDock in about 3 weeks",
+      "description": "A dedicated specialist moves your donor data, sets up your workflows and trains your team, so most teams are live on DonorDock in about 3 weeks. From $3,800.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/online-giving",
-      "title": "Accept Donations Online with DonorDock",
-      "description": "Raise more funds with unlimited Giving Pages. Customizable and embeddable for your nonprofit!",
+      "title": "Online giving pages and donation forms | DonorDock",
+      "description": "Accept donations online with branded giving pages and forms. Set them up in minutes, embed them on your site and see every gift land in your DonorDock CRM.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/otto",
-      "title": "Otto AI | Your Nonprofit's Multitasking Sidekick",
-      "description": "your nonprofit’s multitasking sidekick inside DonorDock. From automated thank-yous to smart donor nudges, Otto helps you get more done in less time, so you can focus on what matters most.",
+      "title": "Otto: The AI fundraising assistant inside DonorDock",
+      "description": "Otto is the AI assistant inside DonorDock. It spots the donor moments that matter, suggests your next step and handles busywork, so your team gets more done.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partner-directory/do-good-better",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Do Good Better | DonorDock partner directory",
+      "description": "A consulting firm that brings joy, bold ideas, and simple strategies to fundraising for growing nonprofits, from major gifts to board engagement and events.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partner-directory/get-fully-funded",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Get Fully Funded | DonorDock partner directory",
+      "description": "Fundraising coaching that helps nonprofits go from overwhelmed to over goal, with a customized plan built on 17+ years of experience.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partner-directory/guava-tree-strategies",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Guava Tree Strategies | DonorDock partner directory",
+      "description": "Sustainable fundraising strategy and team coaching that helps nonprofits move beyond survival mode, with realistic plans that ease the pressure on development staff.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partner-directory/memoryfox",
-      "title": "DonorDock",
-      "description": null,
+      "title": "MemoryFox | DonorDock partner directory",
+      "description": "A storytelling platform that helps nonprofits collect authentic photos, videos, and testimonials (with built-in consent) and turn them into appeals, reports, and content.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partner-directory/nonprofit-automation-agency",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Nonprofit Automation Agency | DonorDock partner directory",
+      "description": "Time-saving workflows and automations that grow your capacity to fundraise, strengthen donor relationships, and reduce the risk of staff turnover.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partner-directory/pacific-northwest-fundraising",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Pacific Northwest Fundraising | DonorDock partner directory",
+      "description": "A team of fundraising specialists who guide nonprofits through a proven, customized process, staying by your side at every step to reach your goals.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partner-directory/rooted-software",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Rooted Software | DonorDock partner directory",
+      "description": "Managed IT, CRM implementation, and custom tech for ministries, churches, and faith-based nonprofits, so your team can focus on mission, not technology.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partner-directory/splendid-consulting",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Splendid Consulting | DonorDock partner directory",
+      "description": "Fundraising strategy and coaching for modern nonprofits: proven systems that grow revenue and turn one-time donors into lifelong supporters, without burning out your team.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partner-directory/tellwell",
-      "title": "DonorDock",
-      "description": null,
+      "title": "TellWell | DonorDock partner directory",
+      "description": "Story-based design and film that helps causes connect with their audiences: donor and impact videos, brand storytelling, and campaign content that moves people to give.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/partners",
-      "title": "DonorDock Partner Program | Refer Nonprofits, Earn Together",
-      "description": "Become a referral partner for DonorDock and benefit both the nonprofit you refer and yourself! Join today.",
+      "title": "DonorDock partner program for nonprofit consultants",
+      "description": "Consultants, coaches, agencies and advisors: partner with DonorDock to help the nonprofits you serve raise more and keep donors. Let's work together.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/pricing",
-      "title": "DonorDock Pricing: $500/month, Everything Included",
-      "description": "$500/month billed annually. CRM, online giving, email and text, and reporting, with 5 users and unlimited contacts. 2% platform fee on donations.",
+      "title": "DonorDock pricing: Every feature, starting at $500/month",
+      "description": "Every feature included, starting at $500/month billed annually and based on your annual revenue. Unlimited users and contacts, plus real help moving your data.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/project-management",
-      "title": "Nonprofit Project Management Built Into Your CRM",
-      "description": "Run fundraising tasks, boards, and follow-ups where your donor data lives. Project management is included in DonorDock at $500/month, no extra tool.",
+      "title": "Nonprofit project management built into your CRM | DonorDock",
+      "description": "Run fundraising tasks, boards and follow-ups where your donor data lives. Project management is included in DonorDock, starting at $500/month. No extra tool.",
       "section": "core"
     },
     {
@@ -2287,32 +2317,32 @@
     },
     {
       "url": "https://www.donordock.com/smart-steward-assessment/level-1",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Level 1: Laying the Groundwork | DonorDock",
+      "description": "See what your Smart Steward assessment result means and the next steps to strengthen donor relationships and build a steadier fundraising process.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/smart-steward-assessment/level-2",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Level 2: Strengthening Your Stewardship | DonorDock",
+      "description": "See what your Smart Steward assessment result means and the next steps to strengthen donor relationships and build a steadier fundraising process.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/smart-steward-assessment/level-3",
-      "title": "DonorDock",
-      "description": null,
+      "title": "Level 3: Scaling with Smarter Stewardship | DonorDock",
+      "description": "See what your Smart Steward assessment result means and the next steps to strengthen donor relationships and build a steadier fundraising process.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/smart-steward-method",
-      "title": "The Smart Steward Method | A Donor Retention Framework",
-      "description": "The Smart Steward Method is a repeatable framework for donor retention: evaluate where each donor stands, establish the next touchpoint, execute it every time. Take the free stewardship assessment.",
+      "title": "The Smart Steward Method: A donor retention framework",
+      "description": "A repeatable framework for donor retention: evaluate where each donor stands, establish the next touchpoint and execute it every time. Take the free assessment.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/solution/ai-for-fundraising",
       "title": "AI for Nonprofit Fundraising | DonorDock + Otto",
-      "description": "Use AI to fundraise smarter, not harder. Otto in DonorDock drafts donor messages, surfaces next steps, and automates stewardship for lean nonprofit teams.",
+      "description": "Use AI to fundraise smarter, not harder. Otto in DonorDock drafts donor messages, surfaces next steps, and automates stewardship for growing nonprofit teams.",
       "section": "core"
     },
     {
@@ -2336,7 +2366,7 @@
     {
       "url": "https://www.donordock.com/solution/crm-migration",
       "title": "Nonprofit CRM Migration, Done For You | DonorDock",
-      "description": "Switch to DonorDock without losing donor data. Our team migrates your gifts, contacts, and history white-glove, typically in under a week, with 90 days of guided onboarding.",
+      "description": "Switch to DonorDock without losing donor data. Our team migrates your gifts, contacts, and history for you, and most teams are live in about 3 weeks.",
       "section": "core"
     },
     {
@@ -2366,7 +2396,7 @@
     {
       "url": "https://www.donordock.com/solution/fundraising-automation",
       "title": "Fundraising Automation Software for Nonprofits | DonorDock",
-      "description": "Automate donor follow-up, thank-yous, receipts, tasks, and stewardship journeys. DonorDock's fundraising automation gives lean nonprofit teams eleven triggers, thirteen actions, and up to twenty steps per workflow.",
+      "description": "Automate donor follow-up, thank-yous, receipts, tasks, and stewardship journeys. DonorDock's fundraising automation gives growing nonprofit teams eleven triggers, thirteen actions, and up to twenty steps per workflow.",
       "section": "core"
     },
     {
@@ -2384,7 +2414,7 @@
     {
       "url": "https://www.donordock.com/solution/major-gifts",
       "title": "Major Gift Management for Growing Nonprofits | DonorDock",
-      "description": "Identify, cultivate, and close major gifts with DonorDock. Prospect tracking, moves management, and relationship tools built for lean nonprofit teams.",
+      "description": "Identify, cultivate, and close major gifts with DonorDock. Prospect tracking, moves management, and relationship tools built for growing nonprofit teams.",
       "section": "core"
     },
     {
@@ -2443,32 +2473,38 @@
     },
     {
       "url": "https://www.donordock.com/solutions-overview",
-      "title": "Fundraising Solutions for Nonprofits | DonorDock",
-      "description": "Explore how DonorDock helps nonprofits tackle their biggest challenges. From donor retention and major gifts to board reporting and team collaboration, find the solution that fits your needs.",
+      "title": "Nonprofit fundraising solutions by challenge | DonorDock",
+      "description": "From donor retention and major gifts to board reporting and team collaboration, see how DonorDock helps growing nonprofits solve their biggest challenges.",
+      "section": "core"
+    },
+    {
+      "url": "https://www.donordock.com/success-partners",
+      "title": "Nonprofit consultants and agencies we trust | DonorDock",
+      "description": "Find consultants, coaches and agencies who help nonprofits raise more, tell better stories and get more out of their tech. Browse our preferred partners.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/terms-conditions-privacy-policy",
-      "title": "Terms, Conditions, & Privacy Policy",
-      "description": "Get all of your questions answered about DonorDock's terms, conditions, an privacy policy",
+      "title": "Terms, conditions and privacy policy | DonorDock",
+      "description": "DonorDock's terms and conditions, end user license agreement, acceptable use policy, privacy policy, support policy and partner program terms.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/the-focused-fundraiser-podcast",
-      "title": "The Focused Fundraiser",
-      "description": "A weekly live show spotlighting real fundraisers who share how they cut through the noise and focus on what matters most. In a few minutes, you’ll hear practical tips, simple tools, and honest stories to help you stay grounded, work smarter, and move your mission forward, without burning out.",
+      "title": "The Focused Fundraiser: a weekly fundraising podcast | DonorDock",
+      "description": "A weekly live show where real fundraisers share how they cut through the noise and focus on what matters most. Practical tips, simple tools and honest stories.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/tools",
-      "title": "Grow your nonprofit with these  Free Tools from DonorDock",
-      "description": "Gain valuable resources to grow your nonprofit's fundraising efforts, help you manage your donations, strengthen donor relationships, and more!",
+      "title": "Free fundraising tools for nonprofit teams | DonorDock",
+      "description": "Free templates, checklists, assessments and guides to help your nonprofit team plan campaigns, ask for gifts and thank donors. Download them and use them today.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/tour",
-      "title": "DonorDock Tour | See the All-in-One Platform in Action",
-      "description": "Explore DonorDock CRM, the all-in-one donor management platform for growing nonprofits. See how CRM, email, online giving, text, and AI work together.",
+      "title": "Product tour: Click through DonorDock's nonprofit CRM",
+      "description": "Click through the real DonorDock app with no sign-up needed. See how donor management, email, text, online giving and AI work together for your nonprofit team.",
       "section": "core"
     },
     {
@@ -2503,524 +2539,524 @@
     },
     {
       "url": "https://www.donordock.com/webinars-events",
-      "title": "DonorDock Webinars & Events",
-      "description": "Get connected into what's happening at DonoDock: an all-in-one fundraising tool built for small to mid-sized nonprofits.",
+      "title": "Free fundraising webinars, live and on demand | DonorDock",
+      "description": "Free fundraising webinars from DonorDock, live and on demand. Learn year-end planning, donor stewardship, email and more, and watch any past session anytime.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/what-is-donordock",
-      "title": "Convince Your Team to Switch to DonorDock",
-      "description": "DonorDock is an all-in-one nonprofit CRM: donor management, online giving, email and text outreach, and reporting. One plan, $500/month, 5 users.",
+      "title": "What is DonorDock? An all-in-one nonprofit CRM platform",
+      "description": "DonorDock is an all-in-one nonprofit CRM: donor management, online giving, email and text outreach, and reporting. Starting at $500/month, with unlimited users.",
       "section": "core"
     },
     {
       "url": "https://www.donordock.com/features/accept-event-donations",
-      "title": "Event Management - Accept event donations: Maximize support from anywhere",
-      "description": "Let donors give even if they can't attend an event. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Accept event donations | DonorDock",
+      "description": "Let donors give even if they can't attend an event. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/accept-recurring-gifts",
-      "title": "Recurring donations - Simplify generosity with recurring giving",
-      "description": "Let donors start a recurring donation with the click of a button. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Accept recurring gifts | DonorDock",
+      "description": "Let donors start a recurring donation with the click of a button. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/activity-reports",
-      "title": "Reporting -",
-      "description": "Keep up to date with the activities of your team and your contacts Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Activity reports | DonorDock",
+      "description": "Keep up to date with the activities of your team and your contacts See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/activity-tracking",
-      "title": "Contact management - Activity and Contact Tracking: See Every Donor Interaction in One Place",
-      "description": "Track every donor touchpoint — gifts, emails, calls, events, and volunteer hours — on a single timeline. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Activity and contact tracking | DonorDock",
+      "description": "Track every donor touchpoint (gifts, emails, calls, events, and volunteer hours) on a single timeline. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/ai-features-for-email",
-      "title": "AI Features - Smart Tools for Email: Four AI Helpers Inside the Editor",
-      "description": "Smart Headings, Smart Text, Smart Images, and Smart Buttons — AI help where you are already writing. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Smart Tools for Email | DonorDock",
+      "description": "Smart Headings, Smart Text, Smart Images, and Smart Buttons. AI help where you are already writing. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/annual-contribution-statements",
-      "title": "Reporting - Annual Contribution Statements Without the January Scramble",
-      "description": "Generate year-end giving statements for every donor at once, then email them or print them for the mail. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Annual contribution statements | DonorDock",
+      "description": "Generate year-end giving statements for every donor at once, then email them or print them for the mail. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/appeal-management",
-      "title": "Donation management - Appeal Management: Know Which Ask Actually Worked",
-      "description": "Track how every gift was solicited, so you stop guessing which appeal earned the money. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Appeal management | DonorDock",
+      "description": "Track how every gift was solicited, so you stop guessing which appeal earned the money. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/apple-pay-google-pay",
-      "title": "Accept donations - Apple Pay and Google Pay for Nonprofits",
-      "description": "Accept Apple Pay and Google Pay donations on your DonorDock giving forms with Stripe. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Apple Pay + Google Pay | DonorDock",
+      "description": "Accept Apple Pay and Google Pay donations on your DonorDock giving forms with Stripe. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/ask-board",
-      "title": "ActionBoard® - AskBoard: A Kanban Pipeline for Revenue Streams You Are Working",
-      "description": "Track solicitations through five moves management stages, with a probability on every ask. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "AskBoard | DonorDock",
+      "description": "Track solicitations through five moves management stages, with a probability on every ask. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/automatic-receipts",
-      "title": "Task automation - Automate donation receipts",
-      "description": "Automatically send a receipt when you receive a donation. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Receipts | DonorDock",
+      "description": "Automatically send a receipt when you receive a donation. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/automatic-thank-yous",
-      "title": "Task automation - Never miss a thank you!",
-      "description": "Never forget to thank your donors with automatic thank yous Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Thank Yous | DonorDock",
+      "description": "Never forget to thank your donors with automatic thank yous See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/automations",
-      "title": "Task automation - Automations: Nonprofit Fundraising and Follow-Up on Autopilot",
-      "description": "Build trigger-based workflows that send the email, create the task, and update the record for you. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Automations | DonorDock",
+      "description": "Build trigger-based workflows that send the email, create the task, and update the record for you. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/badges-and-tags",
-      "title": "Contact management - Badges and tags",
-      "description": "Use unique badges and gift tags to sort and segment your contacts. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Badges and tags | DonorDock",
+      "description": "Use unique badges and gift tags to sort and segment your contacts. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/bank-transfer",
-      "title": "Accept donations - Simplify Donations with ACH Transfers in DonorDock",
-      "description": "Allow donors to give via bank-to-bank transfers. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "ACH | DonorDock",
+      "description": "Allow donors to give via bank-to-bank transfers. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/bulk-data-import",
-      "title": "Data management - Bulk Importing: Move Your Data into DonorDock Fast",
-      "description": "Import contacts, gifts, activities, campaigns, funds, and appeals in bulk using CSV uploads with built-in field mapping. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Bulk importing | DonorDock",
+      "description": "Import contacts, gifts, activities, campaigns, funds, and appeals in bulk using CSV uploads with built-in field mapping. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/campaign-goal-thermometer",
-      "title": "Branded donation forms and giving pages - Drive Donor Engagement with Fundraising Goal Thermometers!",
-      "description": "A visual indicator of your campaign goals built directly into online giving pages. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Campaign Goal Thermometer | DonorDock",
+      "description": "A visual indicator of your campaign goals built directly into online giving pages. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/campaign-graphs-reports",
-      "title": "Reporting - Campaign Reports: Compare This Year Against Last, Side by Side",
-      "description": "Dollars raised, donor counts, retention, and gift size for any campaign — and up to three campaigns at once. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Campaign reports | DonorDock",
+      "description": "Dollars raised, donor counts, retention, and gift size for any campaign, and up to three campaigns at once. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/campaigns-appeals-and-funds",
-      "title": "Branded donation forms and giving pages - Comprehensive Fundraising Management",
-      "description": "Account for all your funds by easily tracking the fund, campaign and appeal type. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Campaigns, appeals, and funds | DonorDock",
+      "description": "Account for all your funds by easily tracking the fund, campaign and appeal type. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/click-tracking",
-      "title": "Email analytics - Monitor engagement with click tracking",
-      "description": "Track which links in your emails are being clicked on and see how you're engaging with your contacts. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Click Tracking | DonorDock",
+      "description": "Track which links in your emails are being clicked on and see how you're engaging with your contacts. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/contact-lists-segments",
-      "title": "Contact management - Contact Lists and Segments: Organize Donors Your Way",
-      "description": "Create targeted contact lists and smart segments for fundraising, marketing, and donor stewardship. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Contact lists & segments | DonorDock",
+      "description": "Create targeted contact lists and smart segments for fundraising, marketing, and donor stewardship. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/credit-card-debit-card-donations",
-      "title": "Accept donations - Maximize Your Fundraising Potential with Credit Card and Debit Card Donations",
-      "description": "Accept all major credit and debit cards through Stripe with the lowest available credit card fees (2.2% + 0.30) Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Credit and debit card donations | DonorDock",
+      "description": "Accept all major credit and debit cards through Stripe with the lowest available credit card fees (2.2% + 0.30) See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/custom-fields",
-      "title": "Data management - Capture Data Your Way with Custom Fields",
-      "description": "Five types of custom fields to capture data exactly where it belongs on contacts, gifts, activities, funds, or form responses. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Custom Fields | DonorDock",
+      "description": "Five types of custom fields to capture data exactly where it belongs on contacts, gifts, activities, funds, or form responses. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/custom-filters",
-      "title": "Segmentation - Level up your donor database with segmentation",
-      "description": "Create custom badges or tags to filter your searches and find the information you need. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Custom filters | DonorDock",
+      "description": "Create custom badges or tags to filter your searches and find the information you need. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/custom-frequencies",
-      "title": "Recurring donations - Optimize Donations with Custom Giving Frequencies",
-      "description": "Set custom recurring giving frequencies that work best for your nonprofit and donors. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Custom giving frequencies | DonorDock",
+      "description": "Set custom recurring giving frequencies that work best for your nonprofit and donors. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/custom-report-builder",
-      "title": "Reporting - Effortlessly create custom reports for your nonprofit",
-      "description": "Easily create custom reports that fit your nonprofit's needs Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Custom report builder | DonorDock",
+      "description": "Easily create custom reports that fit your nonprofit's needs See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/customizable-design",
-      "title": "Branded donation forms and giving pages - Tailor your giving pages with customizable designs",
-      "description": "Have consistent branding across your website: change colors and fonts, or add images, gifs and videos. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Customizable designs | DonorDock",
+      "description": "Have consistent branding across your website: change colors and fonts, or add images, gifs and videos. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/dafpay-donor-advised-funds",
-      "title": "Accept donations - Unlock Donor Advised Fund Giving",
-      "description": "Make it simple for donors to give through DAFs, and easier for your nonprofit to manage them. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "DAFpay (Donor Advised Funds) | DonorDock",
+      "description": "Make it simple for donors to give through DAFs, and easier for your nonprofit to manage them. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/data-migration",
-      "title": "Data management - Nonprofit Data Migration: Bring Your Donor History With You",
-      "description": "Move contacts, gifts, activities, and pledges out of your old system and into DonorDock, with a real person helping you map the file. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Data migration | DonorDock",
+      "description": "Move contacts, gifts, activities, and pledges out of your old system and into DonorDock, with a real person helping you map the file. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/default-giving-frequencies",
-      "title": "Recurring donations - Empower donors to make a lasting impact",
-      "description": "Use default monthly or annual recurring giving frequencies. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Default giving frequencies | DonorDock",
+      "description": "Use default monthly or annual recurring giving frequencies. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/design-with-canva",
-      "title": "Email and marketing mail creator - Elevate your communications with Canva Designs",
-      "description": "Add Canva designs directly into emails and letters. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Design with Canva | DonorDock",
+      "description": "Add Canva designs directly into emails and letters. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/document-management",
-      "title": "Contact management - Document Management: Keep the Paperwork With the Record",
-      "description": "Attach PDFs, Word files, spreadsheets, and images directly to a contact, gift, or activity. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Document management | DonorDock",
+      "description": "Attach PDFs, Word files, spreadsheets, and images directly to a contact, gift, or activity. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/donor-journeys",
-      "title": "Task automation - Donor Journeys: Map the Path, Then Let It Run",
-      "description": "Six prebuilt donor journeys for first-time, recurring, prospective, mid-level, major, and lapsed donors. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Donor journeys | DonorDock",
+      "description": "Six prebuilt donor journeys for first-time, recurring, prospective, mid-level, major, and lapsed donors. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/drag-and-drop-letter-editor",
-      "title": "Email and marketing mail creator - Drag-and-Drop Email and Letter Editor: Create Beautiful Outreach in Minutes",
-      "description": "Design professional emails and printed letters with a visual editor, mail merge, templates, and built-in Canva integration. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Drag and drop editor | DonorDock",
+      "description": "Design professional emails and printed letters with a visual editor, mail merge, templates, and built-in Canva integration. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/email-analytics",
-      "title": "Email analytics - Email Analytics That Track Gifts, Not Just Opens",
-      "description": "Sends, deliveries, opens, clicks, bounces, unsubscribes — and the dollars each email actually raised. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Email analytics | DonorDock",
+      "description": "Sends, deliveries, opens, clicks, bounces, unsubscribes, and the dollars each email actually raised. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/email-bounce-detection",
-      "title": "Email analytics - Maintain a clean email list with bounce detection",
-      "description": "Know if your email is sent to an invalid email address Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Email bounce detection | DonorDock",
+      "description": "Know if your email is sent to an invalid email address See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/email-campaigns",
-      "title": "Email and marketing mail creator - Email Campaigns: Send Targeted Emails to the Right Donors",
-      "description": "Create, schedule, and send branded email campaigns to segmented donor lists — with open rate and click tracking built in. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Email campaigns | DonorDock",
+      "description": "Create, schedule, and send branded email campaigns to segmented donor lists, with open rate and click tracking built in. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/email-marketing-templates",
-      "title": "Email and marketing mail creator - Email and Letter Templates With Merge Tags Built In",
-      "description": "Build a thank-you letter, receipt, or appeal once, then let merge tags personalize it for every donor. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Email and letter templates | DonorDock",
+      "description": "Build a thank-you letter, receipt, or appeal once, then let merge tags personalize it for every donor. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/event-giving-pages",
-      "title": "Event Management - Supercharge Your Fundraising with Event Giving Pages",
-      "description": "Create a unique giving page set up just for your event. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Event giving pages | DonorDock",
+      "description": "Create a unique giving page set up just for your event. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/forecast-dashboard",
-      "title": "Reporting - Forecast Dashboard: See the Revenue You Already Have Coming",
-      "description": "Combine upcoming pledge installments, recurring gifts, and open asks into one view of expected revenue, shown next to the gifts you've already received. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Forecast Dashboard | DonorDock",
+      "description": "Combine upcoming pledge installments, recurring gifts, and open asks into one view of expected revenue, shown next to the gifts you've already received. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/fully-embeddable",
-      "title": "Branded donation forms and giving pages - Fully embeddable donation and signup forms",
-      "description": "Build your donors' trust with donation forms that integrate seamlessly with your website Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Fully embeddable | DonorDock",
+      "description": "Build your donors' trust with donation forms that integrate seamlessly with your website See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/fund-designation",
-      "title": "Branded donation forms and giving pages - Empower donors to choose where their gifts go with Funds",
-      "description": "Donors can give their online gifts to specific funds or projects via built in online giving Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Fund designation | DonorDock",
+      "description": "Donors can give their online gifts to specific funds or projects via built in online giving See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/fund-tracking",
-      "title": "Financial management - Fund Tracking",
-      "description": "Track gifts and grants to specific funds, so all your transactions are accounted for. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Fund tracking | DonorDock",
+      "description": "Track gifts and grants to specific funds, so all your transactions are accounted for. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/fundraising-dashboard",
-      "title": "Reporting - Fundraising Dashboard",
-      "description": "Access a visual dashboard of graphs and charts to keep you informed on your progress Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Fundraising dashboard | DonorDock",
+      "description": "Access a visual dashboard of graphs and charts to keep you informed on your progress See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/gift-batch-entry",
-      "title": "Data management - Enter Gifts in Batches, Without the Headache",
-      "description": "Create named gift batches with default values for Campaign, Fund, and Gift Date, then choose which batch is active so every entry lands exactly where it belongs. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Gift Batch Entry | DonorDock",
+      "description": "Create named gift batches with default values for Campaign, Fund, and Gift Date, then choose which batch is active so every entry lands exactly where it belongs. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/gift-reports",
-      "title": "Reporting - Gift Reports: Every Donation, Sliced the Way You Need It",
-      "description": "Thirteen standard gift reports including LYBNT and SYBNT, plus the filters to build any view of your giving data. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Gift reports | DonorDock",
+      "description": "Thirteen standard gift reports including LYBNT and SYBNT, plus the filters to build any view of your giving data. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/gift-tags",
-      "title": "Donation management - Gift Tags: Label a Donation Any Way You Need To",
-      "description": "Tag gifts by whatever matters to you, and let DonorDock apply the important ones automatically. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Gift tags | DonorDock",
+      "description": "Tag gifts by whatever matters to you, and let DonorDock apply the important ones automatically. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/gift-tracking",
-      "title": "Donation management - Boost Fundraising with Donation Tracking",
-      "description": "Track gifts, tickets, memberships, and more. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Gift tracking | DonorDock",
+      "description": "Track gifts, tickets, memberships, and more. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/grant-management",
-      "title": "Donation management - Grant Management: Track Deadlines, Documents, and Funding Pipelines",
-      "description": "Manage the full grant lifecycle — from prospect research to reporting — using DonorDock's Ask Boards. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Grant management | DonorDock",
+      "description": "Manage the full grant lifecycle, from prospect research to reporting, using DonorDock's Ask Boards. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/honorarium-memorial-giving",
-      "title": "Branded donation forms and giving pages - Anonymous, Memorial, and Honorarium Giving: Respect Donor Intentions",
-      "description": "Let donors give anonymously, in memory of someone, or in honor of someone — with automatic notifications to honorees. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Anonymous and honorarium giving | DonorDock",
+      "description": "Let donors give anonymously, in memory of someone, or in honor of someone, with automatic notifications to honorees. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/households",
-      "title": "Contact management - Households: One Mailing for the Couple, Separate Records for the People",
-      "description": "Group family members under a household without losing anyone's individual giving history. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Households | DonorDock",
+      "description": "Group family members under a household without losing anyone's individual giving history. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/in-kind-gifts",
-      "title": "Donation management - In-Kind Gifts: Track Non-Cash Donations and Valuations",
-      "description": "Record, value, and report on donated goods, services, and property with proper documentation for tax receipts. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "In-kind gifts | DonorDock",
+      "description": "Record, value, and report on donated goods, services, and property with proper documentation for tax receipts. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/integrate-with-your-finance-tools",
-      "title": "Payout management - Seamlessly integrate with your finance tools",
-      "description": "Integrate seamlessly with your accounting and finance tools to keep your data organized. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Integrate with your finance tools | DonorDock",
+      "description": "Integrate seamlessly with your accounting and finance tools to keep your data organized. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/like-a-virtual-assistant",
-      "title": "ActionBoard® - Action Board: Your Daily Task Manager with intelligent nudges",
-      "description": "ActionBoard organizes your daily priorities — donor follow-ups, thank-yous, and deadlines — so nothing falls through the cracks. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Action Boards | DonorDock",
+      "description": "ActionBoard organizes your daily priorities (donor follow-ups, thank-yous, and deadlines) so nothing falls through the cracks. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/mail-annual-giving-statements",
-      "title": "Email and marketing mail creator - Effortlessly send annual giving statements",
-      "description": "Generate annual giving statements that are targeted to specific donor segments. Can be emailed or mailed out Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Send annual giving statements | DonorDock",
+      "description": "Generate annual giving statements that are targeted to specific donor segments. Can be emailed or mailed out See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/marketing-contact-signup-forms",
-      "title": "Branded donation forms and giving pages - Boost Your Nonprofit's Outreach with Contact  Forms",
-      "description": "Create flexible signup forms with custom fields, automatic SMS consent, smart response tracking, and embeddable sharing. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Marketing contact signup forms | DonorDock",
+      "description": "Create flexible signup forms with custom fields, automatic SMS consent, smart response tracking, and embeddable sharing. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/matching-gifts-integration",
-      "title": "Branded donation forms and giving pages - Matching Gifts Integration: Double Donations with Employer Matching",
-      "description": "Help donors discover if their employer matches gifts — and make it easy to submit matching gift requests right from your giving page. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Matching gifts integration | DonorDock",
+      "description": "Help donors discover if their employer matches gifts, and make it easy to submit matching gift requests right from your giving page. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/membership-management",
-      "title": "Contact management - Membership Management: Track Levels, Renewals, and Benefits",
-      "description": "Manage membership tiers, track renewals, trigger automated renewal reminder sequences, and automate member communications — all inside your donor CRM. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Membership management | DonorDock",
+      "description": "Manage membership tiers, track renewals, trigger automated renewal reminder sequences, and automate member communications, all inside your donor CRM. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/merge-contacts",
-      "title": "Contact management - Merge Contacts: Eliminate Duplicates and Clean Your Database",
-      "description": "Find and merge duplicate contacts to keep your donor data accurate, complete, and trustworthy. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Merge contacts | DonorDock",
+      "description": "Find and merge duplicate contacts to keep your donor data accurate, complete, and trustworthy. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/migrate-recurring-donations",
-      "title": "Recurring donations - Seamlessly transfer existing gifts to DonorDock",
-      "description": "Transfer previous recurring gifts into DonorDock. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Migrate recurring donations | DonorDock",
+      "description": "Transfer previous recurring gifts into DonorDock. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/moves-management",
-      "title": "Donation management - Moves Management: Build Major Gift Pipelines with Ask Boards",
-      "description": "Track donor cultivation from identification through solicitation and stewardship using DonorDock's visual Ask Boards. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Moves Management | DonorDock",
+      "description": "Track donor cultivation from identification through solicitation and stewardship using DonorDock's visual Ask Boards. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/offline-donations",
-      "title": "Donation management - Offline Donations: Track Cash, Check, and In-Person Gifts",
-      "description": "Manually record cash, check, and in-person donations so every gift is captured in your donor database. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Offline donations | DonorDock",
+      "description": "Manually record cash, check, and in-person donations so every gift is captured in your donor database. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/paypal-donations",
-      "title": "Accept donations - Simplify Your Giving with PayPal Donations",
-      "description": "Accept donations with PayPal, tracked automatically in DonorDock. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "PayPal donations | DonorDock",
+      "description": "Accept donations with PayPal, tracked automatically in DonorDock. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/pledge-tracking",
-      "title": "Donation management - Pledge Tracking: Manage Commitments and Payment Schedules",
-      "description": "Record pledges, set payment schedules, track fulfillment, and trigger automated pledge reminder sequences — all from your donor CRM. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Pledge tracking | DonorDock",
+      "description": "Record pledges, set payment schedules, track fulfillment, and trigger automated pledge reminder sequences, all from your donor CRM. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/prebuilt-reports-library",
-      "title": "Reporting - Prebuilt Nonprofit Reports, Ready on Day One",
-      "description": "Thirty-one standard reports built in, so you are not designing a report before you can answer a simple question. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Prebuilt reports library | DonorDock",
+      "description": "Thirty-one standard reports built in, so you are not designing a report before you can answer a simple question. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/project-management",
-      "title": "ActionBoard® - Set projects, track progress, and stay aligned.",
-      "description": "Map out timelines, assign owners, and monitor progress at every stage. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Project Management | DonorDock",
+      "description": "Map out timelines, assign owners, and monitor progress at every stage. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/quickbooks-integration",
-      "title": "Financial management - QuickBooks Integration for Nonprofits: Gifts Into Your Books Automatically",
-      "description": "Sync DonorDock gifts to QuickBooks Online as sales receipts every hour, or export to QuickBooks Desktop. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "QuickBooks integration | DonorDock",
+      "description": "Sync DonorDock gifts to QuickBooks Online as sales receipts every hour, or export to QuickBooks Desktop. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/redirect-after-gift",
-      "title": "Branded donation forms and giving pages - Enhance the donor experience with a personalized thank you",
-      "description": "After giving, send donors to a page on your website or use a built-in thank you screen. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Redirect after gift | DonorDock",
+      "description": "After giving, send donors to a page on your website or use a built-in thank you screen. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/scan-to-donate",
-      "title": "Accept donations - Boost Donations with DonorDock's Scan-to-Donate",
-      "description": "Let mobile users simplify giving with a scan-to-donate option. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Scan-to-donate | DonorDock",
+      "description": "Let mobile users simplify giving with a scan-to-donate option. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/smart-nudges",
-      "title": "ActionBoard® - Smart Nudges: AI-Powered Engagement Reminders from Otto",
-      "description": "Otto AI analyzes your donor data and surfaces timely nudges — birthdays, lapsed donors, engagement milestones — so you never miss a touchpoint. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Smart Nudges | DonorDock",
+      "description": "Otto AI analyzes your donor data and surfaces timely nudges (birthdays, lapsed donors, engagement milestones) so you never miss a touchpoint. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/soft-credits",
-      "title": "Donation management - Soft Credits: Give Credit to Whoever Made the Gift Happen",
-      "description": "Record who influenced a donation without double-counting the money. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Soft credits | DonorDock",
+      "description": "Record who influenced a donation without double-counting the money. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/square-donations",
-      "title": "Accept donations - Effortlessly Accept Donations with Square",
-      "description": "Use our Zapier Connector to accept donations with Square. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Square donations | DonorDock",
+      "description": "Use our Zapier Connector to accept donations with Square. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/stewardship-journeys",
-      "title": "Task automation - Stewardship Journeys: Automate Donor Follow-Up Sequences",
-      "description": "Create automated email and task sequences that nurture donors after every gift, event, or milestone. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Stewardship Journeys | DonorDock",
+      "description": "Create automated email and task sequences that nurture donors after every gift, event, or milestone. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/stripe-donations",
-      "title": "Accept donations - Seamlessly Process Stripe Donations with DonorDock",
-      "description": "Receive gifts directly into your Stripe account, tracked automatically in DonorDock. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Stripe donations | DonorDock",
+      "description": "Receive gifts directly into your Stripe account, tracked automatically in DonorDock. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/suggested-giving-amounts",
-      "title": "Branded donation forms and giving pages - Encourage donations with suggested giving amounts",
-      "description": "Customize giving amount suggestions, button text, and amount labels on your giving pages — make every ask feel like your organization. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Suggested giving amounts | DonorDock",
+      "description": "Customize giving amount suggestions, button text, and amount labels on your giving pages. Make every ask feel like your organization. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/team-management",
-      "title": "Security - Team and User Management: Everyone Sees What They Should",
-      "description": "Add team members, set one of five roles, assign ownership, and keep your donor data controlled without locking people out. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Team and user management | DonorDock",
+      "description": "Add team members, set one of five roles, assign ownership, and keep your donor data controlled without locking people out. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/text-conversations",
-      "title": "Texting - Two-Way Text Conversations With Your Donors",
-      "description": "A real texting inbox inside your CRM, where every reply lands on the donor's record. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Text conversations | DonorDock",
+      "description": "A real texting inbox inside your CRM, where every reply lands on the donor's record. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/text-message-donation",
-      "title": "Texting - Make Giving Easy with Text-to-Donate",
-      "description": "Simplify donors' giving with Text-to-Donate Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Donate with text messages | DonorDock",
+      "description": "Simplify donors' giving with Text-to-Donate See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/text-message-outreach",
-      "title": "Texting - Text Message Outreach: Reach Donors Where They Are",
-      "description": "Send individual and bulk text messages to donors for event reminders, appeals, thank-yous, and real-time engagement. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Text message outreach | DonorDock",
+      "description": "Send individual and bulk text messages to donors for event reminders, appeals, thank-yous, and real-time engagement. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/text-to-donate",
-      "title": "Accept donations - Simplify giving with Text-to-Donate!",
-      "description": "Simplify mobile users' giving with a text-to-donate option. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Text-to-donate | DonorDock",
+      "description": "Simplify mobile users' giving with a text-to-donate option. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/ticket-purchases",
-      "title": "Event Management - Streamline your ticket sales with DonorDock",
-      "description": "Let donors purchase tickets to your events. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Ticket purchases | DonorDock",
+      "description": "Let donors purchase tickets to your events. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/trust-and-security",
-      "title": "Security - Enterprise-Grade Security for Your Donor Data",
-      "description": "PCI & SOC 2 compliance, isolated databases, infrastructure redundancy, and a tested disaster recovery plan — so your donor data is always safe. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Trust & Security | DonorDock",
+      "description": "PCI & SOC 2 compliance, isolated databases, infrastructure redundancy, and a tested disaster recovery plan, so your donor data is always safe. See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/unlimited-contacts",
-      "title": "DonorDock Pricing: $500/month, Everything Included",
-      "description": "$500/month billed annually. CRM, online giving, email and text, and reporting, with 5 users and unlimited contacts. 2% platform fee on donations.",
+      "title": "DonorDock pricing: Every feature, starting at $500/month",
+      "description": "Every feature included, starting at $500/month billed annually and based on your annual revenue. Unlimited users and contacts, plus real help moving your data.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/unlimited-pages",
-      "title": "Branded donation forms and giving pages - Create unlimited giving pages and forms",
-      "description": "Design as many giving pages as your nonprofit needs Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Unlimited pages and forms | DonorDock",
+      "description": "Design as many giving pages as your nonprofit needs See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/use-canva-designs",
-      "title": "Branded donation forms and giving pages - Drive Donations with Canva Designs in DonorDock",
-      "description": "Pull Canva designs directly onto your webpage Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Use Canva designs | DonorDock",
+      "description": "Pull Canva designs directly onto your webpage See how it works in DonorDock.",
       "section": "features"
     },
     {
       "url": "https://www.donordock.com/features/volunteer-management",
-      "title": "Contact management - Donor and Volunteer Management Software",
-      "description": "Track volunteer hours, sign-ups, and donor history in one CRM instead of two. Learn more how DonorDock can help you simplify your donor management.",
+      "title": "Volunteer tracking | DonorDock",
+      "description": "Track volunteer hours, sign-ups, and donor history in one CRM instead of two. See how it works in DonorDock.",
       "section": "features"
     },
     {
@@ -3085,7 +3121,7 @@
     },
     {
       "url": "https://www.donordock.com/integrations/clickbid",
-      "title": "Clickbid + DonorDock Integration",
+      "title": "ClickBid + DonorDock Integration",
       "description": "ClickBid is an event-fundraising platform built for nonprofits. It helps manage auction and bidding events, track bids, monitor sales, and consolidate data around auction items, winners, and payments.",
       "section": "integrations"
     },
@@ -3224,7 +3260,7 @@
     {
       "url": "https://www.donordock.com/integrations/jot-form",
       "title": "JotForm + DonorDock Integration",
-      "description": "The newly redesigned Jotform lets you build forms faster than ever, with powerful widgets and a responsive editor that works offline—without even needing to sign up for an account.",
+      "description": "The newly redesigned Jotform lets you build forms faster than ever, with powerful widgets and a responsive editor that works offline, without even needing to sign up for an account.",
       "section": "integrations"
     },
     {
@@ -3236,7 +3272,7 @@
     {
       "url": "https://www.donordock.com/integrations/mailchimp",
       "title": "Mailchimp + DonorDock Integration",
-      "description": "Share your ideas with Mailchimp email newsletters—then use its landing page and form builders to grow your lists and take marketing further with drip and transactional emails.",
+      "description": "Share your ideas with Mailchimp email newsletters, then use its landing page and form builders to grow your lists and take marketing further with drip and transactional emails.",
       "section": "integrations"
     },
     {
@@ -3253,8 +3289,8 @@
     },
     {
       "url": "https://www.donordock.com/integrations/monday",
-      "title": "Monday + DonorDock Integration",
-      "description": "monday.com helps you move projects forward fast, letting everyone know what's been done on a task—and what needs finished right now.",
+      "title": "monday.com + DonorDock Integration",
+      "description": "monday.com helps you move projects forward fast, letting everyone know what's been done on a task and what needs to be finished right now.",
       "section": "integrations"
     },
     {
@@ -3284,7 +3320,7 @@
     {
       "url": "https://www.donordock.com/integrations/pledge-it",
       "title": "Pledge It + DonorDock Integration",
-      "description": "Pledge It offers Peer-to-peer fundraising tools nonprofits need to empower their supporters, grow their community and amplify their mission.",
+      "description": "Pledge It is the event fundraising platform for nonprofit teams. Run galas, golf tournaments, auctions, walk/run/rides and peer-to-peer campaigns, then sync every gift and pledge into DonorDock automatically.",
       "section": "integrations"
     },
     {
@@ -3302,7 +3338,7 @@
     {
       "url": "https://www.donordock.com/integrations/quickbooks-online",
       "title": "QuickBooks Online + DonorDock Integration",
-      "description": "Tired of double entry? DonorDock's seamless integration with QuickBooks Online automatically syncs donations and transactions—no manual data entry required. Spend more time growing your organization and connecting with donors, and less time on bookkeeping.",
+      "description": "Tired of double entry? DonorDock's seamless integration with QuickBooks Online automatically syncs donations and transactions, with no manual data entry required. Spend more time growing your organization and connecting with donors, and less time on bookkeeping.",
       "section": "integrations"
     },
     {
@@ -3319,13 +3355,13 @@
     },
     {
       "url": "https://www.donordock.com/integrations/signupgenius",
-      "title": "Signup-Genius + DonorDock Integration",
+      "title": "SignUpGenius + DonorDock Integration",
       "description": "SignUpGenius is an organizational tool that takes away the hassle of coordinating groups so your organization can focus on its impact on your community.",
       "section": "integrations"
     },
     {
       "url": "https://www.donordock.com/integrations/simpletix",
-      "title": "Simpletix + DonorDock Integration",
+      "title": "SimpleTix + DonorDock Integration",
       "description": "SimpleTix is an e-commerce company that offers turn-key solutions for event websites and online ticketing.",
       "section": "integrations"
     },
@@ -3355,7 +3391,7 @@
     },
     {
       "url": "https://www.donordock.com/integrations/surveymonkey",
-      "title": "Survey Monkey + DonorDock Integration",
+      "title": "SurveyMonkey + DonorDock Integration",
       "description": "SurveyMonkey is the easiest way to create surveys and get answers. SurveyMonkey lets you whip up a survey quickly and get targeted answers from the audience you want to ask.",
       "section": "integrations"
     },
@@ -3385,7 +3421,7 @@
     },
     {
       "url": "https://www.donordock.com/integrations/wordpress",
-      "title": "Wordpress + DonorDock Integration",
+      "title": "WordPress + DonorDock Integration",
       "description": "WordPress is web software you can use to create a beautiful website or blog. Nearly 20% of the top 10 million websites and over 60 million people have chosen WordPress to power the place on the web they call \"home\".",
       "section": "integrations"
     },
@@ -3528,12 +3564,6 @@
       "section": "tools"
     },
     {
-      "url": "https://www.donordock.com/tools/ai-assistant-for-nonprofits",
-      "title": "AI Assistant for Nonprofits - Free Tools from DonorDock",
-      "description": "NEW: Powerful Nonprofit Management with Otto: The AI Assistant from DonorDock",
-      "section": "tools"
-    },
-    {
       "url": "https://www.donordock.com/tools/automatic-note-taking-tool",
       "title": "Automatic Note Taking Tool - Free Tools from DonorDock",
       "description": "A free digital assistant that turns conversations and meetings into typed notes, instantly",
@@ -3602,7 +3632,7 @@
     {
       "url": "https://www.donordock.com/tools/donordock-best-donor-database-for-small-nonprofits",
       "title": "Donor Database and Fundraising Suite - Free Tools from DonorDock",
-      "description": "Learn more about DonorDock's donor management, online giving and donor outreach",
+      "description": "See how DonorDock brings donor management, online giving, email and texting together for growing nonprofits.",
       "section": "tools"
     },
     {
@@ -3710,7 +3740,7 @@
     {
       "url": "https://www.donordock.com/tools/nonprofit-strategic-plan",
       "title": "Annual Strategic Planner - Free Tools from DonorDock",
-      "description": "A one-page framework to help your nonprofit set clear priorities, define goals, and track progress throughout the year. This annual strategic plan template keeps your team aligned, your board confident, and your mission moving forward—without the overwhelm of a bulky report.",
+      "description": "A one-page framework to help your nonprofit set clear priorities, define goals, and track progress throughout the year. This annual strategic plan template keeps your team aligned, your board confident, and your mission moving forward, without the overwhelm of a bulky report.",
       "section": "tools"
     },
     {
@@ -3740,13 +3770,13 @@
     {
       "url": "https://www.donordock.com/tools/smart-steward-assessment",
       "title": "Smart Steward Assessment - Free Tools from DonorDock",
-      "description": "Take the 3-minute Smart Steward Assessment to uncover how your nonprofit’s donor engagement stacks up—and what to do next.",
+      "description": "Take the 3-minute Smart Steward Assessment to uncover how your nonprofit’s donor engagement stacks up, and what to do next.",
       "section": "tools"
     },
     {
       "url": "https://www.donordock.com/tools/the-6-donor-journeys-every-nonprofit-should-use",
       "title": "The 6 Donor Journeys every nonprofit should use - Free Tools from DonorDock",
-      "description": "Without a clear plan, donors can lose connection with your cause, and you may be missing out on long-term support. The key to growing donor relationships is intentional engagement—and we’ve made it easy for you.",
+      "description": "Without a clear plan, donors can lose connection with your cause, and you may be missing out on long-term support. The key to growing donor relationships is intentional engagement, and we’ve made it easy for you.",
       "section": "tools"
     },
     {
