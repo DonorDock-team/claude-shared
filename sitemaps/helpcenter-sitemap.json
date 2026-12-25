@@ -2,9 +2,9 @@
   "help_center": {
     "name": "DonorDock Help Center",
     "base_url": "https://helpcenter.donordock.com",
-    "scraped_at": "2026-12-18T15:08:30Z",
-    "total_articles": 371,
-    "total_categories": 25,
+    "scraped_at": "2026-12-25T15:55:16Z",
+    "total_articles": 352,
+    "total_categories": 24,
     "format": "compact"
   },
   "category_index": {
@@ -15,7 +15,7 @@
       "International SupportLearn about DonorDock’s U.S.-based requirements and availability outside the United States",
       "Trust & ComplianceFind our W-9, terms, security information, and other company documentation",
       "Contribution Statements",
-      "DonorDock and Zapier Overview 💜",
+      "Zapier",
       "Households and When to Use Them in DonorDock",
       "How to Sort and Filter Reports"
     ],
@@ -32,6 +32,7 @@
       "Updating a Stripe Subscription to DonorDock Product"
     ],
     "Product Updates": [
+      "Product Updates 12.19.2026",
       "Product Updates 12.10.2026",
       "Product Updates 12.07.2026",
       "Product Updates 11.24.2026",
@@ -76,7 +77,6 @@
       "Uploading and Managing Documents in DonorDock",
       "Managing Memberships in DonorDock",
       "Contact Notes in DonorDock",
-      "Communication Preferences and Unsubscribes",
       "Add a Profile Image to a Contact record",
       "Managing Duplicate Contact Records",
       "Archiving, Reactivating, and Deleting Contacts",
@@ -135,7 +135,8 @@
       "Event Tracking in DonorDock",
       "Create and Manage Split Pledges",
       "Creating and Editing Split Transactions",
-      "Public Names for Campaigns, Appeals, and Funds"
+      "Public Names for Campaigns, Appeals, and Funds",
+      "How Integrations and Automations Affect Split Gifts"
     ],
     "Topics > Forms": [
       "Online Giving Forms vs. Outreach Forms"
@@ -203,34 +204,23 @@
       "Create a New Automation"
     ],
     "Topics > Integrations": [
-      "How Integrations and Automations Affect Split Gifts",
       "MCP Setup",
-      "Meta Pixel with DonorDock",
-      "Feathr Super Pixel with DonorDock",
-      "Integrations in DonorDock",
-      "Google Analytics with DonorDock",
-      "Integration Builder in DonorDock",
-      "API Keys",
-      "QuickBooks and DonorDock",
-      "QuickBooks Online DonorDock Integration",
-      "Installing QuickBooks Online in Integration Builder",
-      "Pausing or Deleting an Installation in the Builder",
-      "Installing Eventbrite in Integration Builder",
-      "Disconnect QuickBooks Online from DonorDock",
-      "QuickBooks Online Disconnected",
-      "Golden and DonorDock",
-      "QuickBooks Desktop Integration Setup",
-      "DonorDock & QuickBooks Online via Zapier",
-      "Double the Donation - 360MatchPro Integration Setup",
-      "GoFundMe Pro and DonorDock Integration",
-      "Integration with Harness using Zapier",
-      "DonorSearch and DonorDock Integration Guide",
-      "OneCause and DonorDock Integration Guide",
-      "POINT Integration with DonorDock",
-      "Fundraise Up integration to DonorDock",
-      "DonorDock to Avid Integration",
-      "Eventbrite to DonorDock Integration",
-      "Pledge It to DonorDock Integration"
+      "QuickBooks Online",
+      "QuickBooks Desktop",
+      "GoFundMe Pro",
+      "Fundraise Up",
+      "Eventbrite",
+      "Pledge It",
+      "OneCause",
+      "Golden",
+      "POINT",
+      "Double the Donation - 360MatchPro",
+      "DonorSearch",
+      "Avid",
+      "Google Analytics",
+      "Feathr Super Pixel",
+      "Meta Pixel",
+      "Integration Builder"
     ],
     "Topics > Settings": [
       "Organization Settings Overview 💜",
@@ -417,17 +407,6 @@
       "Manage Outreach Forms",
       "Use Outreach Forms for RSVPs and Event Registration",
       "Outreach Form Examples"
-    ],
-    "Topics > Integrations > Integration Builder Apps": [
-      "QuickBooks Online",
-      "Eventbrite",
-      "Google Forms",
-      "DonorDock",
-      "Jotform",
-      "Constant Contact",
-      "Google Analytics 4",
-      "Google Sheets",
-      "MailChimp"
     ]
   },
   "articles": [
@@ -468,10 +447,10 @@
       "summary": "Contribution Statements in DonorDock\n11/12/2026\nAnnual Statements\nContribution Statements\nEOY\nReporting\nStatements\n+\n5\nSending annual Contribution Statements is an important part of donor engagement."
     },
     {
-      "title": "DonorDock and Zapier Overview 💜",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/donordock-and-zapier-overview-kv28RGQKYm/Steps/1116415",
+      "title": "Zapier",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/zapier-kv28RGQKYm/Steps/1116415",
       "category": "Home",
-      "summary": "DonorDock + Zapier Overview\n8/25/2026\nIntegrations\n+\n1\nYour DonorDock account has the ability to connect with Zapier, a tool that links thousands of cloud apps and services."
+      "summary": "Zapier\n12/21/2026\nIntegrations\n+\n1\nYour DonorDock account has the ability to connect with Zapier, a tool that links thousands of cloud apps and services."
     },
     {
       "title": "Households and When to Use Them in DonorDock",
@@ -544,6 +523,12 @@
       "url": "https://helpcenter.donordock.com/kb/guide/en/updating-a-stripe-subscription-to-donordock-product-7UytIgsctY/Steps/6020332",
       "category": "Video Guides",
       "summary": "Updating a Stripe Subscription to DonorDock Product\n9/30/2026\nImports\nMigrations\nTraining Video\nvideo\n+\n4\nThis video walks through updating an existing recurring subscription in Stripe so it uses..."
+    },
+    {
+      "title": "Product Updates 12.19.2026",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/product-updates-12-19-2026-AnrLe6TmK8/Steps/6177904",
+      "category": "Product Updates",
+      "summary": "Product Updates 12.19.2026\n12/21/2026\nRelease Notes\n+\n1\nNew features & improvements\nQuickBooks Online: Custom Sales Receipt Configurations\nYou now have greater flexibility over how Gifts sync to..."
     },
     {
       "title": "Product Updates 12.10.2026",
@@ -796,12 +781,6 @@
       "url": "https://helpcenter.donordock.com/kb/guide/en/contact-notes-in-donordock-8vwRpEZJNI/Steps/3294080",
       "category": "Topics > Contacts",
       "summary": "Contact Notes in DonorDock\n8/18/2026\nContacts\nNotes\n+\n2\nDonorDock provides several activity types for tracking engagement with your donors, including Emails, Letters, Texts, Phone Calls, Meetings,..."
-    },
-    {
-      "title": "Communication Preferences and Unsubscribes",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/communication-preferences-and-unsubscribes-oQZ7MAvKU1/Steps/3066969",
-      "category": "Topics > Contacts",
-      "summary": "Communication Preferences and Unsubscribes\n8/18/2026\nCommunication Preferences\nContacts\n+\n2\nUnderstanding and respecting your donors' communication preferences is an important part of building..."
     },
     {
       "title": "Add a Profile Image to a Contact record",
@@ -1122,6 +1101,12 @@
       "summary": "Public Names for Campaigns, Appeals, and Funds\n12/11/2026\nAppeals\nCampaigns\nDonor Portal\nGifts\nTransactions\n+\n5\nCampaigns, Appeals, and Funds in DonorDock may have internal naming conventions that..."
     },
     {
+      "title": "How Integrations and Automations Affect Split Gifts",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/how-integrations-and-automations-affect-split-gifts-0ILsS6Fakd/Steps/6156625",
+      "category": "Topics > Transactions",
+      "summary": "How Integrations and Automations Affect Split Gifts\n12/7/2026\nGifts\nIntegrations\nSplit Transactions\nTransactions\n+\n4\nWhen a gift is split across multiple campaigns, appeals, or funds in DonorDock,..."
+    },
+    {
       "title": "Online Giving Forms vs. Outreach Forms",
       "url": "https://helpcenter.donordock.com/kb/guide/en/online-giving-forms-vs-outreach-forms-NLSMFte2Du/Steps/6014272",
       "category": "Topics > Forms",
@@ -1155,7 +1140,7 @@
       "title": "Contact Reports",
       "url": "https://helpcenter.donordock.com/kb/guide/en/contact-reports-TvauOkElrV/Steps/6032771",
       "category": "Topics > Reporting",
-      "summary": "Contact Reports\n10/8/2026\nContact Reports\nReporting\nReports\n+\n3\nContact Reports help you learn more about the people, households, and organizations in your DonorDock database."
+      "summary": "Contact Reports\n12/21/2026\nContact Reports\nReporting\nReports\n+\n3\nContact Reports help you learn more about the people, households, and organizations in your DonorDock database."
     },
     {
       "title": "Gift Reports",
@@ -1464,172 +1449,106 @@
       "summary": "Create a New Automation\nTo create a new automation, you may either copy an existing Automaton or build a new Automation from scratch."
     },
     {
-      "title": "How Integrations and Automations Affect Split Gifts",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/how-integrations-and-automations-affect-split-gifts-0ILsS6Fakd/Steps/6156625",
-      "category": "Topics > Integrations",
-      "summary": "How Integrations and Automations Affect Split Gifts\n12/7/2026\nGifts\nIntegrations\nSplit Transactions\nTransactions\n+\n4\nWhen a gift is split across multiple campaigns, appeals, or funds in DonorDock,..."
-    },
-    {
       "title": "MCP Setup",
       "url": "https://helpcenter.donordock.com/kb/guide/en/mcp-setup-57AW2gFDo5/Steps/5966276",
       "category": "Topics > Integrations",
       "summary": "MCP Setup Guide\n11/15/2026\nIntegrations\n+\n1\nConnect DonorDock to the AI assistant you already use, like Claude, ChatGPT, or Google Gemini, and ask about your donors in plain language."
     },
     {
-      "title": "Meta Pixel with DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/meta-pixel-with-donordock-vkOk4j6ttZ/Steps/5691987",
+      "title": "QuickBooks Online",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/quickbooks-online-ARLK6apcVn/Steps/3853455",
       "category": "Topics > Integrations",
-      "summary": "Meta Pixel with DonorDock\n6/11/2026\nThe Meta Pixel connects your DonorDock giving page to your Meta (Facebook and Instagram) ad account."
+      "summary": "QuickBooks Online\n12/23/2026\nIntegrations\nQuickBooks\n+\n2\nQuickBooks Online is a cloud-based accounting platform that allows organizations to track income, expenses, bank transactions, and other..."
     },
     {
-      "title": "Feathr Super Pixel with DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/feathr-super-pixel-with-donordock-b5QTVRtt0C/Steps/5691993",
+      "title": "QuickBooks Desktop",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/quickbooks-desktop-px3uNKdDnt/Steps/1116440",
       "category": "Topics > Integrations",
-      "summary": "Feathr Super Pixel with DonorDock\n6/11/2026\nThe Feathr Super Pixel connects your DonorDock giving page to your Feathr account, so you can track campaign performance and retarget people who've..."
+      "summary": "QuickBooks Desktop\n12/21/2026\nIntegrations\n+\n1\nQuickBooks is a commonly used accounting software. QuickBooks Desktop is a traditional accounting software that is downloaded and installed on a..."
     },
     {
-      "title": "Integrations in DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/integrations-in-donordock-xVMHvawfiJ/Steps/3749539",
+      "title": "GoFundMe Pro",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/gofundme-pro-o6mFGCVSsb/Steps/1116417",
       "category": "Topics > Integrations",
-      "summary": "Integrations in DonorDock\nIntegrations enable you to link other applications and tools to your DonorDock account, facilitating the exchange of information between them."
+      "summary": "GoFundMe Pro\n12/21/2026\nClassy\nGFM Pro\nGoFundMe\nGoFundMe Pro\nIntegrations\n+\n5\nGoFundMe Pro, formerly known as Classy, is an online fundraising platform designed for nonprofit organizations."
     },
     {
-      "title": "Google Analytics with DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/google-analytics-with-donordock-MKg58BWa0O/Steps/4228905",
+      "title": "Fundraise Up",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/fundraise-up-WC7EUPuxly/Steps/4885543",
       "category": "Topics > Integrations",
-      "summary": "Google Analytics with DonorDock\n6/11/2026\nGoogle Analytics 4 is the next generation of Google Analytics which collects event-based data to better understand the user journeys."
+      "summary": "Fundraise Up\n12/21/2026\nFRU\nFundraise Up\nIntegrations\n+\n3\nThe Fundraise Up integration automatically syncs donation data from your Fundraise Up account into DonorDock."
     },
     {
-      "title": "Integration Builder in DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/integration-builder-in-donordock-y1NEjdrUXu/Steps/3826960",
+      "title": "Eventbrite",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/eventbrite-lg44tDjYsU/Steps/5889824",
       "category": "Topics > Integrations",
-      "summary": "Integration Builder in DonorDock\nThe Integration Builder works through Albato to create integrations with other tools.\nListed below are the applications available in the Integration Builder."
+      "summary": "Eventbrite\n12/21/2026\nEventbrite\nIntegrations\n+\n2\nEventbrite is an event management platform that connects directly to DonorDock, bringing event registrations, ticket purchases, attendees, and..."
     },
     {
-      "title": "API Keys",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/api-keys-UtuvmokoU7/Steps/1116414",
+      "title": "Pledge It",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/pledge-it-l04JPw7z2o/Steps/6003442",
       "category": "Topics > Integrations",
-      "summary": "How to Use API Keys\nIntegrations\n+\n1\nAPI Keys (application programming interface keys) can be created for integrating with other applications."
+      "summary": "Pledge It\n12/21/2026\nIntegrations\nPledge It\n+\n2\nPledge It is a fundraising platform that helps nonprofits manage campaigns, peer-to-peer fundraising, events and ticketing, donations, recurring..."
     },
     {
-      "title": "QuickBooks and DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/quickbooks-and-donordock-Wwj8l6xDKm/Steps/3854565",
+      "title": "OneCause",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/onecause-Pyz8TPAShv/Steps/2145329",
       "category": "Topics > Integrations",
-      "summary": "QuickBooks and DonorDock\nQuickBooks Desktop\nand\nQuickBooks Online\nare two different versions of the popular accounting software, each designed to meet specific organizational needs."
+      "summary": "OneCause\n12/21/2026\nIntegrations\nOneCause\n+\n2\nOneCause is an online fundraising and event platform built for nonprofit organizations."
     },
     {
-      "title": "QuickBooks Online DonorDock Integration",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/quickbooks-online-donordock-integration-ARLK6apcVn/Steps/3853455",
+      "title": "Golden",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/golden-z52OaDE8cj/Steps/3858757",
       "category": "Topics > Integrations",
-      "summary": "QuickBooks Online DonorDock Integration\n12/8/2026\nQuickBooks Online is a cloud-based accounting software that allows users to manage finances, track expenses, and generate receipts from anywhere..."
+      "summary": "Golden\n12/21/2026\nGolden is a volunteer management platform designed to simplify and optimize volunteer coordination. The Golden and DonorDock integration enables the direct transfer of volunteer..."
     },
     {
-      "title": "Installing QuickBooks Online in Integration Builder",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/installing-quickbooks-online-in-integration-builder-3sJ8hcxM6k/Steps/3827169",
+      "title": "POINT",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/point-IKsTyq1Fwa/Steps/4876211",
       "category": "Topics > Integrations",
-      "summary": "Installing QuickBooks Online in Integration Builder\nThe Integration Builder uses Albato to connect to various tools.\nOne available integration is with QuickBooks Online, which users can set up in..."
+      "summary": "POINT\n12/21/2026\nIntegrations\nPOINT\nPOINT app\n+\n3\nThe DonorDock + POINT integration helps you keep volunteer and donor information in one place."
     },
     {
-      "title": "Pausing or Deleting an Installation in the Builder",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/pausing-or-deleting-an-installation-in-the-builder-ZWtjBm4lcs/Steps/3827239",
+      "title": "Double the Donation - 360MatchPro",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/double-the-donation-360matchpro-IO6e2FRGeh/Steps/1116419",
       "category": "Topics > Integrations",
-      "summary": "Pausing or Deleting an Installation in the Builder\nThere might be instances when you need to pause or remove an installment in the builder."
+      "summary": "Double the Donation - 360MatchPro\n12/21/2026\nIntegrations\n+\n1\n360 MatchPro is a fundraising software platform that helps nonprofits increase your matching gift revenue."
     },
     {
-      "title": "Installing Eventbrite in Integration Builder",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/installing-eventbrite-in-integration-builder-pAJ71XRo75/Steps/3827620",
-      "category": "Topics > Integrations",
-      "summary": "Installing Eventbrite in Integration Builder\nThe Integration Builder utilizes Albato to create connections with various tools."
-    },
-    {
-      "title": "Disconnect QuickBooks Online from DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/disconnect-quickbooks-online-from-donordock-hpIZN9O9Qs/Steps/3854367",
-      "category": "Topics > Integrations",
-      "summary": "Disconnect QuickBooks Online from DonorDock\nIf there comes a time when you need to disconnect the connection between DonorDock and QuickBooks Online, this may be completed within QuickBooks..."
-    },
-    {
-      "title": "QuickBooks Online Disconnected",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/quickbooks-online-disconnected-QGX5iJhUUe/Steps/3802439",
-      "category": "Topics > Integrations",
-      "summary": "QuickBooks Online Disconnected\nIf you have disconnected QuickBooks Online from DonorDock in error, use the following steps to re-connect:\nLog in to DonorDock\nNavigate to the Settings Menu (grid icon..."
-    },
-    {
-      "title": "Golden and DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/golden-and-donordock-z52OaDE8cj/Steps/3858757",
-      "category": "Topics > Integrations",
-      "summary": "Golden and DonorDock\nGolden is a volunteer management platform designed to simplify and optimize volunteer coordination. The Golden and DonorDock integration enables the direct transfer of volunteer..."
-    },
-    {
-      "title": "QuickBooks Desktop Integration Setup",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/quickbooks-desktop-integration-setup-px3uNKdDnt/Steps/1116440",
-      "category": "Topics > Integrations",
-      "summary": "QuickBooks Desktop Integration Setup\nIntegrations\n+\n1\nQuickBooks is a commonly used accounting software. QuickBooks Desktop is a traditional accounting software that is downloaded and installed on a..."
-    },
-    {
-      "title": "DonorDock & QuickBooks Online via Zapier",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/donordock-quickbooks-online-via-zapier-SSI5KYuoyg/Steps/1169916",
-      "category": "Topics > Integrations",
-      "summary": "DonorDock & QuickBooks Online via Zapier\nIntegrations\n+\n1\nThis integration option relies on Zapier. Learn more about\nusing Zapier with DonorDock."
-    },
-    {
-      "title": "Double the Donation - 360MatchPro Integration Setup",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/double-the-donation-360matchpro-integration-setup-IO6e2FRGeh/Steps/1116419",
-      "category": "Topics > Integrations",
-      "summary": "Double the Donation - 360MatchPro Integration Setup\nIntegrations\n+\n1\n360 MatchPro is a fundraising software platform that helps nonprofits increase your matching gift revenue."
-    },
-    {
-      "title": "GoFundMe Pro and DonorDock Integration",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/gofundme-pro-and-donordock-integration-o6mFGCVSsb/Steps/1116417",
-      "category": "Topics > Integrations",
-      "summary": "GoFundMe Pro and DonorDock Integration\n9/22/2026\nClassy\nGFM Pro\nGoFundMe\nGoFundMe Pro\nIntegrations\n+\n5\nGoFundMe Pro, formerly known as Classy, is an online fundraising platform designed for..."
-    },
-    {
-      "title": "Integration with Harness using Zapier",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/integration-with-harness-using-zapier-0c5C4YvREX/Steps/1170029",
-      "category": "Topics > Integrations",
-      "summary": "Integrations with Harness\nIntegrations\n+\n1\nZapier Templates to help you connect Harness to DonorDock\nThese templates will help you set up your Zapier integration between DonorDock and Harness."
-    },
-    {
-      "title": "DonorSearch and DonorDock Integration Guide",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/donorsearch-and-donordock-integration-guide-uMMvpTZtPQ/Steps/2271360",
+      "title": "DonorSearch",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/donorsearch-uMMvpTZtPQ/Steps/2271360",
       "category": "Topics > Integrations",
       "summary": "DonorSearch + DonorDock\nIntegrations\n+\n1\nDonorSearch is a wealth screening and analytics software that gives you actionable insights and wealth intelligence that enriches your donor data, helping..."
     },
     {
-      "title": "OneCause and DonorDock Integration Guide",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/onecause-and-donordock-integration-guide-Pyz8TPAShv/Steps/2145329",
+      "title": "Avid",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/avid-ilGxWaWErV/Steps/5131563",
       "category": "Topics > Integrations",
-      "summary": "OneCause and DonorDock Integration\n9/22/2026\nIntegrations\nOneCause\n+\n2\nOneCause is an online fundraising and event platform built for nonprofit organizations."
+      "summary": "Avid\n12/21/2026\nFRU\nFundraise Up\nIntegrations\n+\n3\nThe DonorDock and Avid integration allows you to sync donor data into Avid for analysis, segmentation, and reporting."
     },
     {
-      "title": "POINT Integration with DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/point-integration-with-donordock-IKsTyq1Fwa/Steps/4876211",
+      "title": "Google Analytics",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/google-analytics-MKg58BWa0O/Steps/4228905",
       "category": "Topics > Integrations",
-      "summary": "POINT Integration with DonorDock\n6/9/2026\nIntegrations\nPOINT\nPOINT app\n+\n3\nThe DonorDock + POINT integration helps you keep volunteer and donor information in one place."
+      "summary": "Google Analytics\n12/21/2026\nGoogle Analytics 4 is the next generation of Google Analytics which collects event-based data to better understand the user journeys."
     },
     {
-      "title": "Fundraise Up integration to DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/fundraise-up-integration-to-donordock-WC7EUPuxly/Steps/4885543",
+      "title": "Feathr Super Pixel",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/feathr-super-pixel-b5QTVRtt0C/Steps/5691993",
       "category": "Topics > Integrations",
-      "summary": "Fundraise Up integration to DonorDock\nFRU\nFundraise Up\nIntegrations\n+\n3\nThe Fundraise Up integration automatically syncs donation data from your Fundraise Up account into DonorDock."
+      "summary": "Feathr Super Pixel\n12/21/2026\nThe Feathr Super Pixel connects your DonorDock giving page to your Feathr account, so you can track campaign performance and retarget people who've engaged with your..."
     },
     {
-      "title": "DonorDock to Avid Integration",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/donordock-to-avid-integration-ilGxWaWErV/Steps/5131563",
+      "title": "Meta Pixel",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/meta-pixel-vkOk4j6ttZ/Steps/5691987",
       "category": "Topics > Integrations",
-      "summary": "DonorDock to Avid Integration\n4/1/2026\nFRU\nFundraise Up\nIntegrations\n+\n3\nThe DonorDock and Avid integration allows you to sync donor data into Avid for analysis, segmentation, and reporting."
+      "summary": "Meta Pixel\n12/21/2026\nThe Meta Pixel connects your DonorDock giving page to your Meta (Facebook and Instagram) ad account."
     },
     {
-      "title": "Eventbrite to DonorDock Integration",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/eventbrite-to-donordock-integration-lg44tDjYsU/Steps/5889824",
+      "title": "Integration Builder",
+      "url": "https://helpcenter.donordock.com/kb/guide/en/integration-builder-y1NEjdrUXu/Steps/3826960",
       "category": "Topics > Integrations",
-      "summary": "Eventbrite to DonorDock Integration\n9/22/2026\nEventbrite\nIntegrations\n+\n2\nEventbrite is an event management platform that connects directly to DonorDock, bringing event registrations, ticket..."
-    },
-    {
-      "title": "Pledge It to DonorDock Integration",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/pledge-it-to-donordock-integration-l04JPw7z2o/Steps/6003442",
-      "category": "Topics > Integrations",
-      "summary": "Pledge It to DonorDock Integration\n9/22/2026\nIntegrations\nPledge It\n+\n2\nPledge It is a fundraising platform that helps nonprofits manage campaigns, peer-to-peer fundraising, events and ticketing,..."
+      "summary": "Integration Builder\n12/21/2026\nAlbato\nIntegrations\n+\n2\nThe Integration Builder is an additional tool in DonorDock that lets your organization connect to supported third-party applications using..."
     },
     {
       "title": "Organization Settings Overview 💜",
@@ -2067,13 +1986,13 @@
       "title": "Bounces and Drops and Cleaning up your Mailing Lists",
       "url": "https://helpcenter.donordock.com/kb/guide/en/bounces-and-drops-and-cleaning-up-your-mailing-lists-9sE70qxx3t/Steps/4608934",
       "category": "Topics > Donor Communications > Emails",
-      "summary": "Bounces and Drops and Cleaning up your Mailing Lists\n9/4/2026\nEmail Marketing\n+\n1\nWhen sending email through DonorDock, some messages may not be successfully delivered."
+      "summary": "Bounces and Drops and Cleaning up your Mailing Lists\n12/21/2026\nEmail Marketing\n+\n1\nWhen sending email through DonorDock, some messages may not be successfully delivered."
     },
     {
       "title": "Managing Email Unsubscribes and Communication Preferences",
       "url": "https://helpcenter.donordock.com/kb/guide/en/managing-email-unsubscribes-and-communication-preferences-rQ6Mgm0sF4/Steps/5931596",
       "category": "Topics > Donor Communications > Emails",
-      "summary": "Managing Email Unsubscribes and Communication Preferences\n9/4/2026\nCommunication Preferences\nEmail Marketing\n+\n2\nDonorDock includes several settings to track how contacts want to be contacted."
+      "summary": "Managing Email Unsubscribes and Communication Preferences\n12/21/2026\nCommunication Preferences\nEmail Marketing\n+\n2\nDonorDock includes several settings to track how contacts want to be contacted."
     },
     {
       "title": "Building Emails with Images",
@@ -2139,7 +2058,7 @@
       "title": "Bulk Texting",
       "url": "https://helpcenter.donordock.com/kb/guide/en/bulk-texting-jJyQ8hyPzN/Steps/2915267",
       "category": "Topics > Donor Communications > Text Messages",
-      "summary": "Bulk Texting\n9/10/2026\nSMS\nText Messages\nTexting\n+\n3\nBulk Texting allows your organization to send a single text message to multiple contacts through DonorDock Outreach."
+      "summary": "Bulk Texting\n12/21/2026\nSMS\nText Messages\nTexting\n+\n3\nBulk Texting allows your organization to send a single text message to multiple contacts through DonorDock Outreach."
     },
     {
       "title": "Text Conversations",
@@ -2163,7 +2082,7 @@
       "title": "Managing Mobile Numbers and Text Deliverability",
       "url": "https://helpcenter.donordock.com/kb/guide/en/managing-mobile-numbers-and-text-deliverability-ceq5Z9qt4K/Steps/2939927",
       "category": "Topics > Donor Communications > Text Messages",
-      "summary": "Managing Mobile Numbers and Text Deliverability\n9/10/2026\nContacts\nText Messages\nTexting\n+\n3\nDonorDock sends text messages using the Mobile Phone field stored on a contact record."
+      "summary": "Managing Mobile Numbers and Text Deliverability\n12/21/2026\nContacts\nText Messages\nTexting\n+\n3\nDonorDock sends text messages using the Mobile Phone field stored on a contact record."
     },
     {
       "title": "Templates Overview 💜",
@@ -2602,60 +2521,6 @@
       "url": "https://helpcenter.donordock.com/kb/guide/en/outreach-form-examples-d0iT8QJwwa/Steps/2441183",
       "category": "Topics > Forms > Outreach Forms",
       "summary": "Outreach Form Examples\n10/1/2026\nForms\nSign Up Forms\n+\n2\nDonorDock Outreach Forms are designed to help your organization collect information from supporters and bring those responses directly into..."
-    },
-    {
-      "title": "QuickBooks Online",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/quickbooks-online-LgQyPzKe3l/Steps/4416769",
-      "category": "Topics > Integrations > Integration Builder Apps",
-      "summary": "QuickBooks Online\nThis app supports the following triggers and actions you can use in your integrations. Triggers listen for specific events, while actions let you create or update data in response."
-    },
-    {
-      "title": "Eventbrite",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/eventbrite-lsvOFt2h10/Steps/4416784",
-      "category": "Topics > Integrations > Integration Builder Apps",
-      "summary": "Eventbrite\nThis app supports the following triggers and actions you can use in your integrations. Triggers listen for specific events, while actions let you create or update data in response."
-    },
-    {
-      "title": "Google Forms",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/google-forms-j70wqUg5od/Steps/4416786",
-      "category": "Topics > Integrations > Integration Builder Apps",
-      "summary": "Google Forms\nThis app supports the following triggers and actions you can use in your integrations. Triggers listen for specific events, while actions let you create or update data in response."
-    },
-    {
-      "title": "DonorDock",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/donordock-jRCOVs6na9/Steps/4416817",
-      "category": "Topics > Integrations > Integration Builder Apps",
-      "summary": "DonorDock\nThis app supports the following triggers and actions you can use in your integrations. Triggers listen for specific events, while actions let you create or update data in response."
-    },
-    {
-      "title": "Jotform",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/jotform-xhj7r6tcnA/Steps/4416841",
-      "category": "Topics > Integrations > Integration Builder Apps",
-      "summary": "Jotform\nThis app supports the following triggers and actions you can use in your integrations. Triggers listen for specific events, while actions let you create or update data in response."
-    },
-    {
-      "title": "Constant Contact",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/constant-contact-hlPcPGRjY2/Steps/4417215",
-      "category": "Topics > Integrations > Integration Builder Apps",
-      "summary": "Constant Contact\nThis app supports the following triggers and actions you can use in your integrations. Triggers listen for specific events, while actions let you create or update data in response."
-    },
-    {
-      "title": "Google Analytics 4",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/google-analytics-4-evABRJAymW/Steps/4417219",
-      "category": "Topics > Integrations > Integration Builder Apps",
-      "summary": "Google Analytics 4\nThis app supports the following triggers and actions you can use in your integrations. Triggers listen for specific events, while actions let you create or update data in response."
-    },
-    {
-      "title": "Google Sheets",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/google-sheets-a2Rz13BWHT/Steps/4417220",
-      "category": "Topics > Integrations > Integration Builder Apps",
-      "summary": "Google Sheets\nThis app supports the following triggers and actions you can use in your integrations. Triggers listen for specific events, while actions let you create or update data in response."
-    },
-    {
-      "title": "MailChimp",
-      "url": "https://helpcenter.donordock.com/kb/guide/en/mailchimp-RZYKeXnh2e/Steps/4417221",
-      "category": "Topics > Integrations > Integration Builder Apps",
-      "summary": "MailChimp\nThis app supports the following triggers and actions you can use in your integrations. Triggers listen for specific events, while actions let you create or update data in response."
     }
   ]
 }
